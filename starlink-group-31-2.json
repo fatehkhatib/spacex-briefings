@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "slug": "starlink-group-31-2",
+ "name": "Starlink Group 31-2 (Starship Flight 15)",
+ "vehicle": "Starship",
+ "configuration": "Starship",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-11-13T22:47:36Z",
+ "netPrecision": "SEC",
+ "missionType": "Communications",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "SpaceX"
+ ],
+ "summary": "15th test flight of the two-stage Starship launch vehicle and 4th flight of Starship V3. Second Starship flight to deploy satellites (a group of Starlink satellites known as Starlink Group 31-2) into stable Low Earth Orbit and first ever to attempt returning the Starship 2nd stage back to the launch site.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary test objective on Flight 15 will be executing a successful launch, ascent, stage separation, boostback burn, and landing by pad arms catching. This will also be the 1st Starship V3 booster to attempt returning to its launch site.\r\n\r\nStarship will deliver 26 Starlink V3 satellites to orbit for the second time, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+ "pad": {
+  "name": "Orbital Launch Pad 2",
+  "location": "SpaceX Starbase, TX, USA"
+ },
+ "boosters": [
+  {
+   "serial": "Booster 22",
+   "flightNumber": 1,
+   "reused": false,
+   "firstFlight": "2026-11-13",
+   "landingAttempted": true,
+   "landingSuccess": false,
+   "landingPlace": "Orbital Launch Mount B",
+   "landingType": "Return to Launch Site"
+  }
+ ],
+ "spacecraft": [
+  {
+   "name": "Ship 42",
+   "destination": "Low Earth Orbit"
+  }
+ ],
+ "weather": null,
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Starship Ship 42 has returned to Starbase.",
+   "source": "https://x.com/i/broadcasts/2brajgZlOKRMka"
+  },
+  {
+   "text": "All Starlink satellites have been deployed.",
+   "source": "https://x.com/spacex/status/2121394268652839309"
+  },
+  {
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2brajgZlOKRMka"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 127 of 2026.",
+  "The world's 264th orbital launch attempt of the year.",
+  "The 4th launch from Orbital Launch Pad 2.",
+  "Booster Booster 22 flew for the 1st time (new)."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/starship-flight-15"
+ ],
+ "generated": "2026-12-02T07:16:19Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

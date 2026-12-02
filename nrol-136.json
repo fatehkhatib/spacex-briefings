@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "slug": "nrol-136",
+ "name": "NROL-136",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-11-22T12:23:56Z",
+ "netPrecision": "SEC",
+ "missionType": "Government/Top Secret",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "National Reconnaissance Office"
+ ],
+ "summary": "Fifteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+ "pad": {
+  "name": "Space Launch Complex 4E",
+  "location": "Vandenberg SFB, CA, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1097",
+   "flightNumber": 14,
+   "reused": true,
+   "firstFlight": "2025-09-03",
+   "landingAttempted": true,
+   "landingSuccess": true,
+   "landingPlace": "Landing Zone 4",
+   "landingType": "Return to Launch Site"
+  }
+ ],
+ "spacecraft": [],
+ "weather": null,
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Launch success.",
+   "source": "https://www.nro.gov/Portals/135/Documents/news/press/2026/NROL-136%20Press%20Release_FINAL.pdf"
+  },
+  {
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2yboJapzrmYNbe"
+  },
+  {
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=CjN4lPx7mD8"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 129 of 2026.",
+  "The world's 271st orbital launch attempt of the year.",
+  "The 310th launch from Space Launch Complex 4E.",
+  "Booster B1097 flew for the 14th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/nrol136"
+ ],
+ "generated": "2026-12-02T07:16:18Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "slug": "starlink-group-15-18",
+ "name": "Starlink Group 15-18",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-10-31T04:04:34Z",
+ "netPrecision": "SEC",
+ "missionType": "Communications",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "SpaceX"
+ ],
+ "summary": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+ "pad": {
+  "name": "Space Launch Complex 4E",
+  "location": "Vandenberg SFB, CA, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1093",
+   "flightNumber": 18,
+   "reused": true,
+   "firstFlight": "2025-04-07",
+   "landingAttempted": true,
+   "landingSuccess": true,
+   "landingPlace": "Of Course I Still Love You",
+   "landingType": "Autonomous Spaceport Drone Ship"
+  }
+ ],
+ "spacecraft": [],
+ "weather": null,
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Launch success.",
+   "source": "https://x.com/spacex/status/2116396849443598707"
+  },
+  {
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/1DGleVlqoaqJL"
+  },
+  {
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=OVOVtaf15eY"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 124 of 2026.",
+  "The world's 254th orbital launch attempt of the year.",
+  "The 306th launch from Space Launch Complex 4E.",
+  "Booster B1093 flew for the 18th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/sl-15-18"
+ ],
+ "generated": "2026-12-02T07:16:22Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

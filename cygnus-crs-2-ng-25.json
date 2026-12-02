@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "slug": "cygnus-crs-2-ng-25",
+ "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-11-29T15:47:23Z",
+ "netPrecision": "SEC",
+ "missionType": "Resupply",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "National Aeronautics and Space Administration",
+  "Northrop Grumman Space Systems"
+ ],
+ "summary": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
+ "pad": {
+  "name": "Space Launch Complex 40",
+  "location": "Cape Canaveral SFS, FL, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1096",
+   "flightNumber": 9,
+   "reused": true,
+   "firstFlight": "2025-07-16",
+   "landingAttempted": true,
+   "landingSuccess": true,
+   "landingPlace": "Landing Zone 40",
+   "landingType": "Return to Launch Site"
+  }
+ ],
+ "spacecraft": [
+  {
+   "name": "Cygnus CRS NG-25 (S.S. James “Jim” A. Lovell)",
+   "destination": "ISS"
+  }
+ ],
+ "weather": null,
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Launch success with solar panels deployed.",
+   "source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+  },
+  {
+   "text": "Spacecraft separation.",
+   "source": "https://www.youtube.com/watch?v=p60kliiJUTs"
+  },
+  {
+   "text": "Liftoff.",
+   "source": "https://www.youtube.com/watch?v=p60kliiJUTs"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 131 of 2026.",
+  "The world's 280th orbital launch attempt of the year.",
+  "The 405th launch from Space Launch Complex 40.",
+  "Booster B1096 flew for the 9th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/ng25"
+ ],
+ "generated": "2026-12-02T07:16:16Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "slug": "chorus",
+ "name": "CHORUS",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Go for Launch",
+ "statusAbbrev": "Go",
+ "flown": false,
+ "net": "2026-12-04T12:55:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Earth Science",
+ "orbit": "Low Earth Orbit",
+ "customer": [],
+ "summary": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
+ "pad": {
+  "name": "Space Launch Complex 40",
+  "location": "Cape Canaveral SFS, FL, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1090",
+   "flightNumber": 15,
+   "reused": true,
+   "firstFlight": "2024-12-17",
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "Landing Zone 40",
+   "landingType": "Return to Launch Site"
+  }
+ ],
+ "spacecraft": [],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Targeting 4th of December.",
+   "source": "https://www.spacex.com/launches/mdachorus"
+  },
+  {
+   "text": "NET December.",
+   "source": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
+  },
+  {
+   "text": "NET late 2026.",
+   "source": "https://services.cds.ca/docs_csn/06360153-00000001-000051924-MDASpace_MDA-PDF.pdf"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 133 of 2026.",
+  "The world's 284th orbital launch attempt of the year.",
+  "The 406th launch from Space Launch Complex 40.",
+  "Booster B1090 flew for the 15th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/mdachorus"
+ ],
+ "generated": "2026-12-02T07:16:23Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

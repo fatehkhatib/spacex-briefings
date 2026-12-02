@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "slug": "oneweb-21",
+ "name": "OneWeb 21",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "To Be Confirmed",
+ "statusAbbrev": "TBC",
+ "flown": false,
+ "net": "2026-12-06T15:44:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Communications",
+ "orbit": "Polar Orbit",
+ "customer": [
+  "Eutelsat OneWeb"
+ ],
+ "summary": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+ "pad": {
+  "name": "Space Launch Complex 4E",
+  "location": "Vandenberg SFB, CA, USA"
+ },
+ "boosters": [
+  {
+   "serial": "Unknown F9",
+   "flightNumber": null,
+   "reused": null,
+   "firstFlight": null,
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "Landing Zone 4",
+   "landingType": "Return to Launch Site"
+  }
+ ],
+ "spacecraft": [],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Updated launch window.",
+   "source": "https://forum.nasaspaceflight.com/index.php?topic=66124.msg2845847#msg2845847"
+  },
+  {
+   "text": "NET December 6 per NOTAMs.",
+   "source": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83260174"
+  },
+  {
+   "text": "NET November from Vandenberg.",
+   "source": "https://www.aerospatium.info/la-chaine-oneweb-de-toulouse-tourne-a-plein-regime/"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 135 of 2026.",
+  "The world's 286th orbital launch attempt of the year.",
+  "The 314th launch from Space Launch Complex 4E."
+ ],
+ "links": [],
+ "generated": "2026-12-02T07:16:25Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

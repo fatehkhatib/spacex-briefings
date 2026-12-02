@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "generated": "2026-12-02T07:16:25Z",
+ "launches": [
+  {
+   "slug": "ussf-380",
+   "name": "USSF-380",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-30T04:22:05Z",
+   "status": "Launch Successful",
+   "json": "ussf-380.json",
+   "pdf": "ussf-380.pdf",
+   "updated": "2026-12-02T07:16:14Z"
+  },
+  {
+   "slug": "cygnus-crs-2-ng-25",
+   "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-29T15:47:23Z",
+   "status": "Launch Successful",
+   "json": "cygnus-crs-2-ng-25.json",
+   "pdf": "cygnus-crs-2-ng-25.pdf",
+   "updated": "2026-12-02T07:16:16Z"
+  },
+  {
+   "slug": "ussf-266",
+   "name": "USSF-266",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-24T16:08:59Z",
+   "status": "Launch Successful",
+   "json": "ussf-266.json",
+   "pdf": "ussf-266.pdf",
+   "updated": "2026-12-02T07:16:17Z"
+  },
+  {
+   "slug": "nrol-136",
+   "name": "NROL-136",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-22T12:23:56Z",
+   "status": "Launch Successful",
+   "json": "nrol-136.json",
+   "pdf": "nrol-136.pdf",
+   "updated": "2026-12-02T07:16:18Z"
+  },
+  {
+   "slug": "ussf-317",
+   "name": "USSF-317",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-21T04:20:35Z",
+   "status": "Launch Successful",
+   "json": "ussf-317.json",
+   "pdf": "ussf-317.pdf",
+   "updated": "2026-12-02T07:16:18Z"
+  },
+  {
+   "slug": "starlink-group-31-2",
+   "name": "Starlink Group 31-2 (Starship Flight 15)",
+   "vehicle": "Starship",
+   "net": "2026-11-13T22:47:36Z",
+   "status": "Launch Successful",
+   "json": "starlink-group-31-2.json",
+   "pdf": "starlink-group-31-2.pdf",
+   "updated": "2026-12-02T07:16:19Z"
+  },
+  {
+   "slug": "ussf-627",
+   "name": "USSF-627",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-12T04:36:30Z",
+   "status": "Launch Successful",
+   "json": "ussf-627.json",
+   "pdf": "ussf-627.pdf",
+   "updated": "2026-12-02T07:16:20Z"
+  },
+  {
+   "slug": "ussf-432",
+   "name": "USSF-432",
+   "vehicle": "Falcon 9",
+   "net": "2026-11-07T00:48:42Z",
+   "status": "Launch Successful",
+   "json": "ussf-432.json",
+   "pdf": "ussf-432.pdf",
+   "updated": "2026-12-02T07:16:21Z"
+  },
+  {
+   "slug": "starlink-group-15-18",
+   "name": "Starlink Group 15-18",
+   "vehicle": "Falcon 9",
+   "net": "2026-10-31T04:04:34Z",
+   "status": "Launch Successful",
+   "json": "starlink-group-15-18.json",
+   "pdf": "starlink-group-15-18.pdf",
+   "updated": "2026-12-02T07:16:22Z"
+  },
+  {
+   "slug": "starlink-group-15-16",
+   "name": "Starlink Group 15-16",
+   "vehicle": "Falcon 9",
+   "net": "2026-10-27T07:25:51Z",
+   "status": "Launch Successful",
+   "json": "starlink-group-15-16.json",
+   "pdf": "starlink-group-15-16.pdf",
+   "updated": "2026-12-02T07:16:23Z"
+  },
+  {
+   "slug": "chorus",
+   "name": "CHORUS",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-04T12:55:00Z",
+   "status": "Go for Launch",
+   "json": "chorus.json",
+   "pdf": "chorus.pdf",
+   "updated": "2026-12-02T07:16:23Z"
+  },
+  {
+   "slug": "nrol-132",
+   "name": "NROL-132",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-04T20:02:00Z",
+   "status": "Go for Launch",
+   "json": "nrol-132.json",
+   "pdf": "nrol-132.pdf",
+   "updated": "2026-12-02T07:16:24Z"
+  },
+  {
+   "slug": "oneweb-21",
+   "name": "OneWeb 21",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-06T15:44:00Z",
+   "status": "To Be Confirmed",
+   "json": "oneweb-21.json",
+   "pdf": "oneweb-21.pdf",
+   "updated": "2026-12-02T07:16:25Z"
+  }
+ ]
+}

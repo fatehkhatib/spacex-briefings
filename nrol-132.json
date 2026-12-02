@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "slug": "nrol-132",
+ "name": "NROL-132",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Go for Launch",
+ "statusAbbrev": "Go",
+ "flown": false,
+ "net": "2026-12-04T20:02:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Government/Top Secret",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "National Reconnaissance Office"
+ ],
+ "summary": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+ "pad": {
+  "name": "Space Launch Complex 4E",
+  "location": "Vandenberg SFB, CA, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1088",
+   "flightNumber": 21,
+   "reused": true,
+   "firstFlight": "2024-11-30",
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "Of Course I Still Love You",
+   "landingType": "Autonomous Spaceport Drone Ship"
+  }
+ ],
+ "spacecraft": [],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "Now targeting Dec 04 at 20:02 UTC",
+   "source": "https://www.spacex.com/launches/nrol132"
+  },
+  {
+   "text": "Now targeting Dec 03 at 20:16 UTC",
+   "source": "https://www.spacex.com/launches/nrol132"
+  },
+  {
+   "text": "GO for launch.",
+   "source": "https://www.spacex.com/launches/nrol132"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 134 of 2026.",
+  "The world's 285th orbital launch attempt of the year.",
+  "The 313th launch from Space Launch Complex 4E.",
+  "Booster B1088 flew for the 21st time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/nrol132"
+ ],
+ "generated": "2026-12-02T07:16:24Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}
