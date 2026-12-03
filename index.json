@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-03T04:53:45Z",
+ "generated": "2026-12-03T05:09:18Z",
  "launches": [
   {
    "slug": "ussf-380",
@@ -10,9 +10,10 @@
    "status": "Launch Successful",
    "json": "ussf-380.json",
    "pdf": "ussf-380.pdf",
-   "updated": "2026-12-03T04:53:00Z",
+   "updated": "2026-12-03T05:09:00Z",
    "pdfMedium": "ussf-380-medium.pdf",
-   "pdfLarge": "ussf-380-large.pdf"
+   "pdfLarge": "ussf-380-large.pdf",
+   "pdfXLarge": "ussf-380-xlarge.pdf"
   },
   {
    "slug": "cygnus-crs-2-ng-25",
@@ -22,9 +23,10 @@
    "status": "Launch Successful",
    "json": "cygnus-crs-2-ng-25.json",
    "pdf": "cygnus-crs-2-ng-25.pdf",
-   "updated": "2026-12-03T04:53:01Z",
+   "updated": "2026-12-03T05:09:01Z",
    "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
-   "pdfLarge": "cygnus-crs-2-ng-25-large.pdf"
+   "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
+   "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf"
   },
   {
    "slug": "ussf-266",
@@ -34,9 +36,10 @@
    "status": "Launch Successful",
    "json": "ussf-266.json",
    "pdf": "ussf-266.pdf",
-   "updated": "2026-12-03T04:53:02Z",
+   "updated": "2026-12-03T05:09:02Z",
    "pdfMedium": "ussf-266-medium.pdf",
-   "pdfLarge": "ussf-266-large.pdf"
+   "pdfLarge": "ussf-266-large.pdf",
+   "pdfXLarge": "ussf-266-xlarge.pdf"
   },
   {
    "slug": "nrol-136",
@@ -46,9 +49,10 @@
    "status": "Launch Successful",
    "json": "nrol-136.json",
    "pdf": "nrol-136.pdf",
-   "updated": "2026-12-03T04:53:03Z",
+   "updated": "2026-12-03T05:09:03Z",
    "pdfMedium": "nrol-136-medium.pdf",
-   "pdfLarge": "nrol-136-large.pdf"
+   "pdfLarge": "nrol-136-large.pdf",
+   "pdfXLarge": "nrol-136-xlarge.pdf"
   },
   {
    "slug": "ussf-317",
@@ -58,9 +62,10 @@
    "status": "Launch Successful",
    "json": "ussf-317.json",
    "pdf": "ussf-317.pdf",
-   "updated": "2026-12-03T04:53:04Z",
+   "updated": "2026-12-03T05:09:04Z",
    "pdfMedium": "ussf-317-medium.pdf",
-   "pdfLarge": "ussf-317-large.pdf"
+   "pdfLarge": "ussf-317-large.pdf",
+   "pdfXLarge": "ussf-317-xlarge.pdf"
   },
   {
    "slug": "starlink-group-31-2",
@@ -70,9 +75,10 @@
    "status": "Launch Successful",
    "json": "starlink-group-31-2.json",
    "pdf": "starlink-group-31-2.pdf",
-   "updated": "2026-12-03T04:53:05Z",
+   "updated": "2026-12-03T05:09:05Z",
    "pdfMedium": "starlink-group-31-2-medium.pdf",
-   "pdfLarge": "starlink-group-31-2-large.pdf"
+   "pdfLarge": "starlink-group-31-2-large.pdf",
+   "pdfXLarge": "starlink-group-31-2-xlarge.pdf"
   },
   {
    "slug": "ussf-627",
@@ -82,9 +88,10 @@
    "status": "Launch Successful",
    "json": "ussf-627.json",
    "pdf": "ussf-627.pdf",
-   "updated": "2026-12-03T04:53:06Z",
+   "updated": "2026-12-03T05:09:06Z",
    "pdfMedium": "ussf-627-medium.pdf",
-   "pdfLarge": "ussf-627-large.pdf"
+   "pdfLarge": "ussf-627-large.pdf",
+   "pdfXLarge": "ussf-627-xlarge.pdf"
   },
   {
    "slug": "ussf-432",
@@ -94,9 +101,10 @@
    "status": "Launch Successful",
    "json": "ussf-432.json",
    "pdf": "ussf-432.pdf",
-   "updated": "2026-12-03T04:53:07Z",
+   "updated": "2026-12-03T05:09:07Z",
    "pdfMedium": "ussf-432-medium.pdf",
-   "pdfLarge": "ussf-432-large.pdf"
+   "pdfLarge": "ussf-432-large.pdf",
+   "pdfXLarge": "ussf-432-xlarge.pdf"
   },
   {
    "slug": "starlink-group-15-18",
@@ -106,9 +114,10 @@
    "status": "Launch Successful",
    "json": "starlink-group-15-18.json",
    "pdf": "starlink-group-15-18.pdf",
-   "updated": "2026-12-03T04:53:08Z",
+   "updated": "2026-12-03T05:09:08Z",
    "pdfMedium": "starlink-group-15-18-medium.pdf",
-   "pdfLarge": "starlink-group-15-18-large.pdf"
+   "pdfLarge": "starlink-group-15-18-large.pdf",
+   "pdfXLarge": "starlink-group-15-18-xlarge.pdf"
   },
   {
    "slug": "starlink-group-15-16",
@@ -118,9 +127,10 @@
    "status": "Launch Successful",
    "json": "starlink-group-15-16.json",
    "pdf": "starlink-group-15-16.pdf",
-   "updated": "2026-12-03T04:53:09Z",
+   "updated": "2026-12-03T05:09:09Z",
    "pdfMedium": "starlink-group-15-16-medium.pdf",
-   "pdfLarge": "starlink-group-15-16-large.pdf"
+   "pdfLarge": "starlink-group-15-16-large.pdf",
+   "pdfXLarge": "starlink-group-15-16-xlarge.pdf"
   },
   {
    "slug": "chorus",
@@ -130,9 +140,10 @@
    "status": "Go for Launch",
    "json": "chorus.json",
    "pdf": "chorus.pdf",
-   "updated": "2026-12-03T04:53:10Z",
+   "updated": "2026-12-03T05:09:10Z",
    "pdfMedium": "chorus-medium.pdf",
-   "pdfLarge": "chorus-large.pdf"
+   "pdfLarge": "chorus-large.pdf",
+   "pdfXLarge": "chorus-xlarge.pdf"
   },
   {
    "slug": "nrol-132",
@@ -142,9 +153,10 @@
    "status": "Go for Launch",
    "json": "nrol-132.json",
    "pdf": "nrol-132.pdf",
-   "updated": "2026-12-03T04:53:11Z",
+   "updated": "2026-12-03T05:09:11Z",
    "pdfMedium": "nrol-132-medium.pdf",
-   "pdfLarge": "nrol-132-large.pdf"
+   "pdfLarge": "nrol-132-large.pdf",
+   "pdfXLarge": "nrol-132-xlarge.pdf"
   },
   {
    "slug": "oneweb-21",
@@ -154,9 +166,10 @@
    "status": "To Be Confirmed",
    "json": "oneweb-21.json",
    "pdf": "oneweb-21.pdf",
-   "updated": "2026-12-03T04:53:12Z",
+   "updated": "2026-12-03T05:09:12Z",
    "pdfMedium": "oneweb-21-medium.pdf",
-   "pdfLarge": "oneweb-21-large.pdf"
+   "pdfLarge": "oneweb-21-large.pdf",
+   "pdfXLarge": "oneweb-21-xlarge.pdf"
   }
  ]
 }
