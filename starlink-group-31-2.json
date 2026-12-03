@@ -28,7 +28,10 @@
    "landingAttempted": true,
    "landingSuccess": false,
    "landingPlace": "Orbital Launch Mount B",
-   "landingType": "Return to Launch Site"
+   "landingType": "Return to Launch Site",
+   "previous": null,
+   "history": [],
+   "career": null
   }
  ],
  "spacecraft": [
@@ -62,6 +65,6 @@
  "links": [
   "https://www.spacex.com/launches/starship-flight-15"
  ],
- "generated": "2026-12-02T07:16:19Z",
+ "generated": "2026-12-02T16:56:30Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

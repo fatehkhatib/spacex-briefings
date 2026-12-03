@@ -28,7 +28,103 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
-   "landingType": "Autonomous Spaceport Drone Ship"
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": {
+    "name": "USSF-385",
+    "net": "2026-09-26T14:00:54Z",
+    "flightNumber": 10,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Of Course I Still Love You"
+   },
+   "history": [
+    {
+     "name": "USSF-385",
+     "net": "2026-09-26T14:00:54Z",
+     "flightNumber": 10,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-20",
+     "net": "2026-08-22T07:25:16Z",
+     "flightNumber": 9,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-51",
+     "net": "2026-07-25T15:51:55Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-46",
+     "net": "2026-07-02T02:58:19Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-37",
+     "net": "2026-05-26T14:50:34Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-14",
+     "net": "2026-04-23T03:23:09Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-15",
+     "net": "2026-03-20T21:51:49Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-34",
+     "net": "2026-02-11T17:11:29Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "NROL-105",
+     "net": "2026-01-17T04:39:51Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 11-30",
+     "net": "2025-11-23T08:48:00Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    }
+   ],
+   "career": {
+    "flights": 11,
+    "landings": 11,
+    "landingAttempts": 11,
+    "firstFlight": "2025-11-23"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +153,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf317"
  ],
- "generated": "2026-12-02T07:16:18Z",
+ "generated": "2026-12-02T16:56:19Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

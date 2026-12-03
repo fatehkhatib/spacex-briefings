@@ -28,7 +28,71 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
-   "landingType": "Autonomous Spaceport Drone Ship"
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": {
+    "name": "SDA Tranche 1 Transport Layer A",
+    "net": "2026-10-10T07:39:44Z",
+    "flightNumber": 6,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Landing Zone 4"
+   },
+   "history": [
+    {
+     "name": "SDA Tranche 1 Transport Layer A",
+     "net": "2026-10-10T07:39:44Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 17-49",
+     "net": "2026-08-12T04:46:47Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "SDA Tranche 1 Transport Layer E",
+     "net": "2026-07-16T20:32:36Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "NROL-179",
+     "net": "2026-06-19T08:50:45Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 17-42",
+     "net": "2026-05-20T02:46:19Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-35",
+     "net": "2026-04-07T02:50:39Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    }
+   ],
+   "career": {
+    "flights": 7,
+    "landings": 7,
+    "landingAttempts": 7,
+    "firstFlight": "2026-04-07"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +121,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf627"
  ],
- "generated": "2026-12-02T07:16:20Z",
+ "generated": "2026-12-02T16:59:59Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

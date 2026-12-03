@@ -28,7 +28,79 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
-   "landingType": "Autonomous Spaceport Drone Ship"
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": {
+    "name": "GPS III SV10",
+    "net": "2026-04-21T06:53:25Z",
+    "flightNumber": 7,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Just Read the Instructions"
+   },
+   "history": [
+    {
+     "name": "GPS III SV10",
+     "net": "2026-04-21T06:53:25Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-48",
+     "net": "2026-03-14T12:37:10Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 6-101",
+     "net": "2026-01-30T07:22:00Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 6-86",
+     "net": "2025-12-01T07:44:10Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-52",
+     "net": "2025-10-16T09:27:10Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-56",
+     "net": "2025-08-27T11:10:40Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 12-15",
+     "net": "2025-05-21T03:19:10Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    }
+   ],
+   "career": {
+    "flights": 8,
+    "landings": 8,
+    "landingAttempts": 8,
+    "firstFlight": "2025-05-21"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +129,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf432"
  ],
- "generated": "2026-12-02T07:16:21Z",
+ "generated": "2026-12-02T17:00:46Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

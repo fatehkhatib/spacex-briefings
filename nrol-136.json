@@ -28,7 +28,127 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Landing Zone 4",
-   "landingType": "Return to Launch Site"
+   "landingType": "Return to Launch Site",
+   "previous": {
+    "name": "USSF-259",
+    "net": "2026-09-17T01:07:56Z",
+    "flightNumber": 13,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Of Course I Still Love You"
+   },
+   "history": [
+    {
+     "name": "USSF-259",
+     "net": "2026-09-17T01:07:56Z",
+     "flightNumber": 13,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-50",
+     "net": "2026-08-19T04:01:07Z",
+     "flightNumber": 12,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Transporter 17 (Dedicated SSO Rideshare)",
+     "net": "2026-07-07T07:12:00Z",
+     "flightNumber": 11,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-43",
+     "net": "2026-06-07T04:24:45Z",
+     "flightNumber": 10,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "NROL-172",
+     "net": "2026-05-12T02:13:50Z",
+     "flightNumber": 9,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-22",
+     "net": "2026-04-19T16:03:09Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-18",
+     "net": "2026-03-08T11:00:19Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-20",
+     "net": "2026-01-25T17:30:39Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Pandora / Twilight rideshare mission",
+     "net": "2026-01-11T13:44:50Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 11-25",
+     "net": "2025-12-04T20:42:20Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Sentinel-6B",
+     "net": "2025-11-17T05:21:42Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 11-39",
+     "net": "2025-10-03T14:06:50Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-8",
+     "net": "2025-09-03T03:51:26Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    }
+   ],
+   "career": {
+    "flights": 14,
+    "landings": 14,
+    "landingAttempts": 14,
+    "firstFlight": "2025-09-03"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +177,6 @@
  "links": [
   "https://www.spacex.com/launches/nrol136"
  ],
- "generated": "2026-12-02T07:16:18Z",
+ "generated": "2026-12-02T16:56:07Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

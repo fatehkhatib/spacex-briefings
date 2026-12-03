@@ -28,7 +28,10 @@
    "landingAttempted": true,
    "landingSuccess": null,
    "landingPlace": "Landing Zone 4",
-   "landingType": "Return to Launch Site"
+   "landingType": "Return to Launch Site",
+   "previous": null,
+   "history": [],
+   "career": null
   }
  ],
  "spacecraft": [],
@@ -57,6 +60,6 @@
   "The 314th launch from Space Launch Complex 4E."
  ],
  "links": [],
- "generated": "2026-12-02T07:16:25Z",
+ "generated": "2026-12-02T17:02:53Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

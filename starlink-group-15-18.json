@@ -28,7 +28,159 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
-   "landingType": "Autonomous Spaceport Drone Ship"
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": {
+    "name": "Starlink Group 15-27",
+    "net": "2026-09-20T01:47:00Z",
+    "flightNumber": 17,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Of Course I Still Love You"
+   },
+   "history": [
+    {
+     "name": "Starlink Group 15-27",
+     "net": "2026-09-20T01:47:00Z",
+     "flightNumber": 17,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-38",
+     "net": "2026-08-08T16:35:02Z",
+     "flightNumber": 16,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-14",
+     "net": "2026-07-14T01:28:17Z",
+     "flightNumber": 15,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-54",
+     "net": "2026-06-15T15:34:35Z",
+     "flightNumber": 14,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-36",
+     "net": "2026-04-30T02:42:49Z",
+     "flightNumber": 13,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Transporter 16 (Dedicated SSO Rideshare)",
+     "net": "2026-03-30T11:02:00Z",
+     "flightNumber": 12,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-26",
+     "net": "2026-02-25T14:17:49Z",
+     "flightNumber": 11,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-30",
+     "net": "2026-01-22T05:47:29Z",
+     "flightNumber": 10,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-12",
+     "net": "2025-12-14T05:49:00Z",
+     "flightNumber": 9,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 11-14",
+     "net": "2025-11-06T21:13:50Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "SDA Tranche 1 Transport Layer C",
+     "net": "2025-10-15T23:06:06Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "SDA Tranche 1 Transport Layer B",
+     "net": "2025-09-10T14:12:11Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-4",
+     "net": "2025-08-14T05:05:37Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-2",
+     "net": "2025-07-16T02:05:20Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-9",
+     "net": "2025-06-17T03:36:50Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-5",
+     "net": "2025-05-16T13:43:50Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 11-11",
+     "net": "2025-04-07T23:06:10Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    }
+   ],
+   "career": {
+    "flights": 18,
+    "landings": 18,
+    "landingAttempts": 18,
+    "firstFlight": "2025-04-07"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +209,6 @@
  "links": [
   "https://www.spacex.com/launches/sl-15-18"
  ],
- "generated": "2026-12-02T07:16:22Z",
+ "generated": "2026-12-02T17:00:57Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

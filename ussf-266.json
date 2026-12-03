@@ -28,7 +28,247 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
-   "landingType": "Autonomous Spaceport Drone Ship"
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": {
+    "name": "USSF-481",
+    "net": "2026-10-16T00:01:05Z",
+    "flightNumber": 28,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Of Course I Still Love You"
+   },
+   "history": [
+    {
+     "name": "USSF-481",
+     "net": "2026-10-16T00:01:05Z",
+     "flightNumber": 28,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "USSF-153",
+     "net": "2026-09-10T15:42:30Z",
+     "flightNumber": 27,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-52",
+     "net": "2026-08-01T03:08:43Z",
+     "flightNumber": 26,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-45",
+     "net": "2026-06-25T03:30:38Z",
+     "flightNumber": 25,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-29",
+     "net": "2026-05-06T03:59:19Z",
+     "flightNumber": 24,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-17",
+     "net": "2026-03-26T23:03:19Z",
+     "flightNumber": 23,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 17-13",
+     "net": "2026-02-15T01:59:59Z",
+     "flightNumber": 22,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "CSG-3",
+     "net": "2026-01-03T02:09:16Z",
+     "flightNumber": 21,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 15-10",
+     "net": "2025-12-02T05:28:20Z",
+     "flightNumber": 20,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 11-12",
+     "net": "2025-10-25T14:20:50Z",
+     "flightNumber": 19,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "NROL-48",
+     "net": "2025-09-22T17:38:00Z",
+     "flightNumber": 18,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 17-6",
+     "net": "2025-08-22T17:04:49Z",
+     "flightNumber": 17,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "TRACERS",
+     "net": "2025-07-23T18:13:00Z",
+     "flightNumber": 16,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 15-6",
+     "net": "2025-06-13T01:54:50Z",
+     "flightNumber": 15,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 15-3",
+     "net": "2025-05-10T00:19:50Z",
+     "flightNumber": 14,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Transporter 13 (Dedicated SSO Rideshare)",
+     "net": "2025-03-15T06:43:00Z",
+     "flightNumber": 13,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 9-14",
+     "net": "2024-12-05T03:05:00Z",
+     "flightNumber": 12,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 9-10",
+     "net": "2024-11-09T06:14:00Z",
+     "flightNumber": 11,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 9-8",
+     "net": "2024-09-25T04:01:20Z",
+     "flightNumber": 10,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Starlink Group 9-5",
+     "net": "2024-08-31T08:48:00Z",
+     "flightNumber": 9,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "NROL-186",
+     "net": "2024-06-29T03:14:00Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "EarthCARE",
+     "net": "2024-05-28T22:20:10Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "Starlink Group 8-1",
+     "net": "2024-04-07T02:25:00Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "Transporter 10 (Dedicated SSO Rideshare)",
+     "net": "2024-03-04T22:05:00Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 4"
+    },
+    {
+     "name": "PACE (Plankton, Aerosol, Cloud, ocean Ecosystem)",
+     "net": "2024-02-08T06:33:36Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 1"
+    },
+    {
+     "name": "Starlink Group 6-34",
+     "net": "2023-12-19T04:01:00Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Dragon CRS-2 SpX-29",
+     "net": "2023-11-10T01:28:14Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 1"
+    },
+    {
+     "name": "Crew-7",
+     "net": "2023-08-26T07:27:27Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 1"
+    }
+   ],
+   "career": {
+    "flights": 29,
+    "landings": 29,
+    "landingAttempts": 29,
+    "firstFlight": "2023-08-26"
+   }
   }
  ],
  "spacecraft": [],
@@ -57,6 +297,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf266"
  ],
- "generated": "2026-12-02T07:16:17Z",
+ "generated": "2026-12-02T16:55:55Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

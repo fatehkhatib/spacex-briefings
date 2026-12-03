@@ -12,7 +12,7 @@
  "missionType": "Earth Science",
  "orbit": "Low Earth Orbit",
  "customer": [],
- "summary": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivalled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
+ "summary": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
  "pad": {
   "name": "Space Launch Complex 40",
   "location": "Cape Canaveral SFS, FL, USA"
@@ -26,7 +26,135 @@
    "landingAttempted": true,
    "landingSuccess": null,
    "landingPlace": "Landing Zone 40",
-   "landingType": "Return to Launch Site"
+   "landingType": "Return to Launch Site",
+   "previous": {
+    "name": "Globalstar 2-R Mission 1 (x 8)",
+    "net": "2026-08-16T01:12:14Z",
+    "flightNumber": 14,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Landing Zone 40"
+   },
+   "history": [
+    {
+     "name": "Globalstar 2-R Mission 1 (x 8)",
+     "net": "2026-08-16T01:12:14Z",
+     "flightNumber": 14,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 40"
+    },
+    {
+     "name": "Starlink Group 10-50",
+     "net": "2026-07-05T10:50:00Z",
+     "flightNumber": 13,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Starlink Group 10-43",
+     "net": "2026-06-04T10:26:30Z",
+     "flightNumber": 12,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Starlink Group 10-46",
+     "net": "2026-03-17T13:27:34Z",
+     "flightNumber": 11,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Starlink Group 6-103",
+     "net": "2026-02-16T07:59:40Z",
+     "flightNumber": 10,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Starlink Group 6-79",
+     "net": "2025-11-22T07:53:50Z",
+     "flightNumber": 9,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Starlink Group 10-59",
+     "net": "2025-10-07T06:46:10Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Dragon CRS-2 SpX-33",
+     "net": "2025-08-24T06:45:36Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "O3b mPower 9-10",
+     "net": "2025-07-22T21:12:00Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-18",
+     "net": "2025-06-18T05:55:10Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 6-67",
+     "net": "2025-05-14T16:38:50Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "Bandwagon 3 (Dedicated Mid-Inclination Rideshare)",
+     "net": "2025-04-22T00:48:34Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 2"
+    },
+    {
+     "name": "Crew-10",
+     "net": "2025-03-14T23:03:48Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 1"
+    },
+    {
+     "name": "O3b mPower 7 & 8",
+     "net": "2024-12-17T22:26:00Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    }
+   ],
+   "career": {
+    "flights": 14,
+    "landings": 14,
+    "landingAttempts": 14,
+    "firstFlight": "2024-12-17"
+   }
   }
  ],
  "spacecraft": [],
@@ -58,6 +186,6 @@
  "links": [
   "https://www.spacex.com/launches/mdachorus"
  ],
- "generated": "2026-12-02T07:16:23Z",
+ "generated": "2026-12-02T17:02:30Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

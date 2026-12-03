@@ -29,7 +29,87 @@
    "landingAttempted": true,
    "landingSuccess": true,
    "landingPlace": "Landing Zone 40",
-   "landingType": "Return to Launch Site"
+   "landingType": "Return to Launch Site",
+   "previous": {
+    "name": "Dragon CRS-2 SpX-35",
+    "net": "2026-10-13T10:33:44Z",
+    "flightNumber": 8,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Landing Zone 40"
+   },
+   "history": [
+    {
+     "name": "Dragon CRS-2 SpX-35",
+     "net": "2026-10-13T10:33:44Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 40"
+    },
+    {
+     "name": "NROL-95",
+     "net": "2026-07-30T07:10:19Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 2"
+    },
+    {
+     "name": "Dragon CRS-2 SpX-34",
+     "net": "2026-05-15T22:05:41Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 40"
+    },
+    {
+     "name": "GPS III SV09",
+     "net": "2026-01-28T04:53:16Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    },
+    {
+     "name": "NROL-77",
+     "net": "2025-12-09T19:16:25Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Landing Zone 2"
+    },
+    {
+     "name": "Starlink Group 6-87",
+     "net": "2025-11-11T03:21:30Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "IMAP & others",
+     "net": "2025-09-24T11:30:50Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Amazon Leo (KF-01)",
+     "net": "2025-07-16T06:30:00Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "A Shortfall of Gravitas"
+    }
+   ],
+   "career": {
+    "flights": 9,
+    "landings": 9,
+    "landingAttempts": 9,
+    "firstFlight": "2025-07-16"
+   }
   }
  ],
  "spacecraft": [
@@ -63,6 +143,6 @@
  "links": [
   "https://www.spacex.com/launches/ng25"
  ],
- "generated": "2026-12-02T07:16:16Z",
+ "generated": "2026-12-02T16:55:43Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
