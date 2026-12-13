@@ -144,9 +144,9 @@
     }
    ],
    "career": {
-    "flights": 14,
-    "landings": 14,
-    "landingAttempts": 14,
+    "flights": 15,
+    "landings": 15,
+    "landingAttempts": 15,
     "firstFlight": "2025-09-03"
    }
   }
@@ -177,6 +177,6 @@
  "links": [
   "https://www.spacex.com/launches/nrol136"
  ],
- "generated": "2026-12-02T16:56:07Z",
+ "generated": "2026-12-13T09:41:19Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

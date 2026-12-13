@@ -14,7 +14,7 @@
  "customer": [
   "United States Space Force"
  ],
- "summary": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
+ "summary": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
  "pad": {
   "name": "Space Launch Complex 4E",
   "location": "Vandenberg SFB, CA, USA"
@@ -297,6 +297,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf266"
  ],
- "generated": "2026-12-02T16:55:55Z",
+ "generated": "2026-12-13T09:41:05Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

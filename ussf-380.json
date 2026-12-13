@@ -14,7 +14,7 @@
  "customer": [
   "United States Space Force"
  ],
- "summary": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+ "summary": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
  "pad": {
   "name": "Space Launch Complex 4E",
   "location": "Vandenberg SFB, CA, USA"
@@ -281,6 +281,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf380"
  ],
- "generated": "2026-12-02T16:55:24Z",
+ "generated": "2026-12-13T09:40:34Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
