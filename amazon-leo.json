@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "slug": "amazon-leo",
+ "name": "Amazon Leo (LF-04)",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Go for Launch",
+ "statusAbbrev": "Go",
+ "flown": false,
+ "net": "2026-12-19T08:53:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Communications",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "Amazon Leo"
+ ],
+ "summary": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+ "pad": {
+  "name": "Space Launch Complex 40",
+  "location": "Cape Canaveral SFS, FL, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1080",
+   "flightNumber": 30,
+   "reused": true,
+   "firstFlight": "2023-05-21",
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "A Shortfall of Gravitas",
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": null,
+   "history": [],
+   "career": null
+  }
+ ],
+ "spacecraft": [],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "GO for launch.",
+   "source": "https://www.spacex.com/launches/lf-04"
+  },
+  {
+   "text": "NET December.",
+   "source": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/"
+  },
+  {
+   "text": "Adding launch",
+   "source": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 139 of 2026.",
+  "The world's 298th orbital launch attempt of the year.",
+  "The 407th launch from Space Launch Complex 40.",
+  "Booster B1080 flew for the 30th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/lf-04"
+ ],
+ "generated": "2026-12-13T07:58:13Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

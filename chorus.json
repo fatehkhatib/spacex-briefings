@@ -4,9 +4,9 @@
  "name": "CHORUS",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Go for Launch",
- "statusAbbrev": "Go",
- "flown": false,
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
  "net": "2026-12-04T12:55:00Z",
  "netPrecision": "MIN",
  "missionType": "Earth Science",
@@ -24,7 +24,7 @@
    "reused": true,
    "firstFlight": "2024-12-17",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "Landing Zone 40",
    "landingType": "Return to Launch Site",
    "previous": {
@@ -150,42 +150,39 @@
     }
    ],
    "career": {
-    "flights": 14,
-    "landings": 14,
-    "landingAttempts": 14,
+    "flights": 15,
+    "landings": 15,
+    "landingAttempts": 15,
     "firstFlight": "2024-12-17"
    }
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": null,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
   {
-   "text": "Targeting 4th of December.",
-   "source": "https://www.spacex.com/launches/mdachorus"
+   "text": "Launch success with both main satellites in contact.",
+   "source": "https://x.com/mda_space/status/2128921261606858870"
   },
   {
-   "text": "NET December.",
-   "source": "https://www.launchphotography.com/Launch_Viewing_Guide.html"
+   "text": "All satellites separated.",
+   "source": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
   },
   {
-   "text": "NET late 2026.",
-   "source": "https://services.cds.ca/docs_csn/06360153-00000001-000051924-MDASpace_MDA-PDF.pdf"
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
   }
  ],
  "facts": [
   "SpaceX launch number 133 of 2026.",
-  "The world's 284th orbital launch attempt of the year.",
+  "The world's 285th orbital launch attempt of the year.",
   "The 406th launch from Space Launch Complex 40.",
   "Booster B1090 flew for the 15th time."
  ],
  "links": [
   "https://www.spacex.com/launches/mdachorus"
  ],
- "generated": "2026-12-02T17:02:30Z",
+ "generated": "2026-12-13T07:42:39Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

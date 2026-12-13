@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "slug": "ussf-491",
+ "name": "USSF-491",
+ "vehicle": "Falcon 9",
+ "configuration": "Falcon 9",
+ "status": "Go for Launch",
+ "statusAbbrev": "Go",
+ "flown": false,
+ "net": "2026-12-17T02:21:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Government/Top Secret",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "United States Space Force"
+ ],
+ "summary": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+ "pad": {
+  "name": "Space Launch Complex 4E",
+  "location": "Vandenberg SFB, CA, USA"
+ },
+ "boosters": [
+  {
+   "serial": "B1093",
+   "flightNumber": 19,
+   "reused": true,
+   "firstFlight": "2025-04-07",
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "Of Course I Still Love You",
+   "landingType": "Autonomous Spaceport Drone Ship",
+   "previous": null,
+   "history": [],
+   "career": null
+  }
+ ],
+ "spacecraft": [],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "GO for launch.",
+   "source": "https://www.spacex.com/launches/ussf491"
+  },
+  {
+   "text": "Now targeting Dec 17 at 02:21 UTC",
+   "source": "https://www.fly.faa.gov/adv/adv_spt.jsp"
+  },
+  {
+   "text": "Added launch.",
+   "source": "https://forum.nasaspaceflight.com/index.php?topic=66671.msg2847306#msg2847306"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 138 of 2026.",
+  "The world's 296th orbital launch attempt of the year.",
+  "The 317th launch from Space Launch Complex 4E.",
+  "Booster B1093 flew for the 19th time."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/ussf491"
+ ],
+ "generated": "2026-12-13T07:54:39Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

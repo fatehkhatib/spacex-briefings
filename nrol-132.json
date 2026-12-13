@@ -4,10 +4,10 @@
  "name": "NROL-132",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Go for Launch",
- "statusAbbrev": "Go",
- "flown": false,
- "net": "2026-12-04T20:02:00Z",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-12-05T21:00:00Z",
  "netPrecision": "MIN",
  "missionType": "Government/Top Secret",
  "orbit": "Low Earth Orbit",
@@ -26,7 +26,7 @@
    "reused": true,
    "firstFlight": "2024-11-30",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
    "landingType": "Autonomous Spaceport Drone Ship",
    "previous": {
@@ -200,42 +200,39 @@
     }
    ],
    "career": {
-    "flights": 20,
-    "landings": 20,
-    "landingAttempts": 20,
+    "flights": 21,
+    "landings": 21,
+    "landingAttempts": 21,
     "firstFlight": "2024-11-30"
    }
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": null,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
   {
-   "text": "Now targeting Dec 04 at 20:02 UTC",
-   "source": "https://www.spacex.com/launches/nrol132"
+   "text": "Launch success.",
+   "source": "https://www.nro.gov/news-media-featured-stories/news-media-press-releases/Archived-Press-Releases/Press-Release-Article/Article/4669566/nro-successfully-launches-16th-proliferated-architecture-mission"
   },
   {
-   "text": "Now targeting Dec 03 at 20:16 UTC",
-   "source": "https://www.spacex.com/launches/nrol132"
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
   },
   {
-   "text": "GO for launch.",
-   "source": "https://www.spacex.com/launches/nrol132"
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=ojZZHkUU55g"
   }
  ],
  "facts": [
   "SpaceX launch number 134 of 2026.",
-  "The world's 285th orbital launch attempt of the year.",
+  "The world's 286th orbital launch attempt of the year.",
   "The 313th launch from Space Launch Complex 4E.",
   "Booster B1088 flew for the 21st time."
  ],
  "links": [
   "https://www.spacex.com/launches/nrol132"
  ],
- "generated": "2026-12-02T17:02:41Z",
+ "generated": "2026-12-13T07:42:25Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

@@ -4,10 +4,10 @@
  "name": "OneWeb 21",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "To Be Confirmed",
- "statusAbbrev": "TBC",
- "flown": false,
- "net": "2026-12-06T15:44:00Z",
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
+ "net": "2026-12-07T15:50:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Polar Orbit",
@@ -21,45 +21,122 @@
  },
  "boosters": [
   {
-   "serial": "Unknown F9",
-   "flightNumber": null,
-   "reused": null,
-   "firstFlight": null,
+   "serial": "B1095",
+   "flightNumber": 9,
+   "reused": true,
+   "firstFlight": "2025-05-21",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "Landing Zone 4",
    "landingType": "Return to Launch Site",
-   "previous": null,
-   "history": [],
-   "career": null
+   "previous": {
+    "name": "USSF-432",
+    "net": "2026-11-07T00:48:42Z",
+    "flightNumber": 8,
+    "landingAttempted": true,
+    "landingSuccess": true,
+    "landingPlace": "Of Course I Still Love You"
+   },
+   "history": [
+    {
+     "name": "USSF-432",
+     "net": "2026-11-07T00:48:42Z",
+     "flightNumber": 8,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Of Course I Still Love You"
+    },
+    {
+     "name": "GPS III SV10",
+     "net": "2026-04-21T06:53:25Z",
+     "flightNumber": 7,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-48",
+     "net": "2026-03-14T12:37:10Z",
+     "flightNumber": 6,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 6-101",
+     "net": "2026-01-30T07:22:00Z",
+     "flightNumber": 5,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 6-86",
+     "net": "2025-12-01T07:44:10Z",
+     "flightNumber": 4,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-52",
+     "net": "2025-10-16T09:27:10Z",
+     "flightNumber": 3,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 10-56",
+     "net": "2025-08-27T11:10:40Z",
+     "flightNumber": 2,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    },
+    {
+     "name": "Starlink Group 12-15",
+     "net": "2025-05-21T03:19:10Z",
+     "flightNumber": 1,
+     "landingAttempted": true,
+     "landingSuccess": true,
+     "landingPlace": "Just Read the Instructions"
+    }
+   ],
+   "career": {
+    "flights": 9,
+    "landings": 9,
+    "landingAttempts": 9,
+    "firstFlight": "2025-05-21"
+   }
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": null,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
   {
-   "text": "Updated launch window.",
-   "source": "https://forum.nasaspaceflight.com/index.php?topic=66124.msg2845847#msg2845847"
+   "text": "Launch success with all satellites in contact.",
+   "source": "https://www.eutelsat.com/media-press/media-centre/news/eutelsat-successfully-launches-32-new-satellites-opening-a-new"
   },
   {
-   "text": "NET December 6 per NOTAMs.",
-   "source": "https://notams.aim.faa.gov/notamSearch/createNotamPdf?transactionid=83260174"
+   "text": "All 32 Payloads deployed",
+   "source": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
   },
   {
-   "text": "NET November from Vandenberg.",
-   "source": "https://www.aerospatium.info/la-chaine-oneweb-de-toulouse-tourne-a-plein-regime/"
+   "text": "Liftoff!",
+   "source": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
   }
  ],
  "facts": [
   "SpaceX launch number 135 of 2026.",
-  "The world's 286th orbital launch attempt of the year.",
-  "The 314th launch from Space Launch Complex 4E."
+  "The world's 287th orbital launch attempt of the year.",
+  "The 314th launch from Space Launch Complex 4E.",
+  "Booster B1095 flew for the 9th time."
  ],
- "links": [],
- "generated": "2026-12-02T17:02:53Z",
+ "links": [
+  "https://www.spacex.com/launches/oneweblaunch21"
+ ],
+ "generated": "2026-12-13T07:42:12Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
