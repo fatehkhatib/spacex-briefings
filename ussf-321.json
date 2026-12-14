@@ -4,11 +4,11 @@
  "name": "USSF-321",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Go for Launch",
- "statusAbbrev": "Go",
+ "status": "Launch in Flight",
+ "statusAbbrev": "In Flight",
  "flown": false,
- "net": "2026-12-14T00:11:00Z",
- "netPrecision": "MIN",
+ "net": "2026-12-14T02:10:58Z",
+ "netPrecision": "SEC",
  "missionType": "Government/Top Secret",
  "orbit": "Polar Orbit",
  "customer": [
@@ -26,7 +26,7 @@
    "reused": true,
    "firstFlight": "2026-04-07",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
    "landingType": "Autonomous Spaceport Drone Ship",
    "previous": {
@@ -111,27 +111,27 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+  },
+  {
+   "text": "Now targeting Dec 14 at 02:10 UTC",
+   "source": "https://www.spacex.com/launches/ussf321"
+  },
+  {
    "text": "Now targeting Dec 14 at 00:11 UTC",
    "source": "https://www.spacex.com/launches/ussf321"
-  },
-  {
-   "text": "GO for launch.",
-   "source": "https://www.spacex.com/launches/ussf321"
-  },
-  {
-   "text": "Added launch.",
-   "source": "https://forum.nasaspaceflight.com/index.php?topic=66647.msg2846287#msg2846287"
   }
  ],
  "facts": [
   "SpaceX launch number 137 of 2026.",
-  "The world's 293rd orbital launch attempt of the year.",
+  "The world's 292nd orbital launch attempt of the year.",
   "The 316th launch from Space Launch Complex 4E.",
   "Booster B1103 flew for the 8th time."
  ],
  "links": [
   "https://www.spacex.com/launches/ussf321"
  ],
- "generated": "2026-12-13T09:45:02Z",
+ "generated": "2026-12-14T03:49:23Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
