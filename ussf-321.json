@@ -4,9 +4,9 @@
  "name": "USSF-321",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Launch in Flight",
- "statusAbbrev": "In Flight",
- "flown": false,
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
  "net": "2026-12-14T02:10:58Z",
  "netPrecision": "SEC",
  "missionType": "Government/Top Secret",
@@ -96,30 +96,27 @@
     }
    ],
    "career": {
-    "flights": 7,
-    "landings": 7,
-    "landingAttempts": 7,
+    "flights": 8,
+    "landings": 8,
+    "landingAttempts": 8,
     "firstFlight": "2026-04-07"
    }
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": null,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
+  {
+   "text": "Launch success.",
+   "source": "https://www.spacex.com/launches/ussf321"
+  },
   {
    "text": "Liftoff.",
    "source": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
   },
   {
    "text": "Now targeting Dec 14 at 02:10 UTC",
-   "source": "https://www.spacex.com/launches/ussf321"
-  },
-  {
-   "text": "Now targeting Dec 14 at 00:11 UTC",
    "source": "https://www.spacex.com/launches/ussf321"
   }
  ],
@@ -132,6 +129,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf321"
  ],
- "generated": "2026-12-14T03:49:23Z",
+ "generated": "2026-12-15T01:55:21Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
