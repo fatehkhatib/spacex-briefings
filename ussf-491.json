@@ -7,7 +7,7 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-17T02:25:37Z",
+ "net": "2026-12-17T04:16:56Z",
  "netPrecision": "SEC",
  "missionType": "Government/Top Secret",
  "orbit": "Low Earth Orbit",
@@ -199,16 +199,16 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Dec 17 at 04:16 UTC",
+   "source": "https://www.spacex.com/launches/ussf491"
+  },
+  {
    "text": "Now targeting Dec 17 at 02:25 UTC",
    "source": "https://www.spacex.com/launches/ussf491"
   },
   {
    "text": "GO for launch.",
    "source": "https://www.spacex.com/launches/ussf491"
-  },
-  {
-   "text": "Now targeting Dec 17 at 02:21 UTC",
-   "source": "https://www.fly.faa.gov/adv/adv_spt.jsp"
   }
  ],
  "facts": [
@@ -220,6 +220,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf491"
  ],
- "generated": "2026-12-16T17:21:05Z",
+ "generated": "2026-12-17T00:12:37Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
