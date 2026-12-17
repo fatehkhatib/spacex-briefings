@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T13:19:22Z",
+ "generated": "2026-12-17T22:16:01Z",
  "launches": [
   {
    "slug": "ussf-491",
@@ -13,7 +13,7 @@
    "pdfMedium": "ussf-491-medium.pdf",
    "pdfLarge": "ussf-491-large.pdf",
    "pdfXLarge": "ussf-491-xlarge.pdf",
-   "updated": "2026-12-17T13:13:18Z"
+   "updated": "2026-12-17T22:10:12Z"
   },
   {
    "slug": "ussf-321",
@@ -26,7 +26,7 @@
    "pdfMedium": "ussf-321-medium.pdf",
    "pdfLarge": "ussf-321-large.pdf",
    "pdfXLarge": "ussf-321-xlarge.pdf",
-   "updated": "2026-12-17T13:13:30Z"
+   "updated": "2026-12-17T22:10:39Z"
   },
   {
    "slug": "nrol-53",
@@ -39,7 +39,7 @@
    "pdfMedium": "nrol-53-medium.pdf",
    "pdfLarge": "nrol-53-large.pdf",
    "pdfXLarge": "nrol-53-xlarge.pdf",
-   "updated": "2026-12-17T13:13:42Z"
+   "updated": "2026-12-17T22:10:51Z"
   },
   {
    "slug": "oneweb-21",
@@ -52,7 +52,7 @@
    "pdfMedium": "oneweb-21-medium.pdf",
    "pdfLarge": "oneweb-21-large.pdf",
    "pdfXLarge": "oneweb-21-xlarge.pdf",
-   "updated": "2026-12-17T13:13:55Z"
+   "updated": "2026-12-17T22:11:02Z"
   },
   {
    "slug": "nrol-132",
@@ -65,7 +65,7 @@
    "pdfMedium": "nrol-132-medium.pdf",
    "pdfLarge": "nrol-132-large.pdf",
    "pdfXLarge": "nrol-132-xlarge.pdf",
-   "updated": "2026-12-17T13:14:07Z"
+   "updated": "2026-12-17T22:11:14Z"
   },
   {
    "slug": "chorus",
@@ -78,7 +78,7 @@
    "pdfMedium": "chorus-medium.pdf",
    "pdfLarge": "chorus-large.pdf",
    "pdfXLarge": "chorus-xlarge.pdf",
-   "updated": "2026-12-17T13:14:22Z"
+   "updated": "2026-12-17T22:11:25Z"
   },
   {
    "slug": "ussf-380",
@@ -91,7 +91,7 @@
    "pdfMedium": "ussf-380-medium.pdf",
    "pdfLarge": "ussf-380-large.pdf",
    "pdfXLarge": "ussf-380-xlarge.pdf",
-   "updated": "2026-12-17T13:14:35Z"
+   "updated": "2026-12-17T22:11:37Z"
   },
   {
    "slug": "cygnus-crs-2-ng-25",
@@ -104,7 +104,7 @@
    "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
    "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
    "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf",
-   "updated": "2026-12-17T13:14:49Z"
+   "updated": "2026-12-17T22:11:49Z"
   },
   {
    "slug": "ussf-266",
@@ -117,7 +117,7 @@
    "pdfMedium": "ussf-266-medium.pdf",
    "pdfLarge": "ussf-266-large.pdf",
    "pdfXLarge": "ussf-266-xlarge.pdf",
-   "updated": "2026-12-17T13:15:01Z"
+   "updated": "2026-12-17T22:12:01Z"
   },
   {
    "slug": "nrol-136",
@@ -130,7 +130,7 @@
    "pdfMedium": "nrol-136-medium.pdf",
    "pdfLarge": "nrol-136-large.pdf",
    "pdfXLarge": "nrol-136-xlarge.pdf",
-   "updated": "2026-12-17T13:15:34Z"
+   "updated": "2026-12-17T22:12:15Z"
   },
   {
    "slug": "amazon-leo",
@@ -143,7 +143,7 @@
    "pdfMedium": "amazon-leo-medium.pdf",
    "pdfLarge": "amazon-leo-large.pdf",
    "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-17T13:15:36Z"
+   "updated": "2026-12-17T22:12:17Z"
   },
   {
    "slug": "starlink-group-15-21",
@@ -156,7 +156,7 @@
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-17T13:15:52Z"
+   "updated": "2026-12-17T22:12:31Z"
   },
   {
    "slug": "starlink-group-31-3",
@@ -169,7 +169,7 @@
    "pdfMedium": "starlink-group-31-3-medium.pdf",
    "pdfLarge": "starlink-group-31-3-large.pdf",
    "pdfXLarge": "starlink-group-31-3-xlarge.pdf",
-   "updated": "2026-12-17T13:15:54Z"
+   "updated": "2026-12-17T22:12:33Z"
   }
  ]
 }
