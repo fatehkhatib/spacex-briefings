@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "slug": "starlink-group-31-3",
+ "name": "Starlink Group 31-3 (Starship Flight 16)",
+ "vehicle": "Starship",
+ "configuration": "Starship",
+ "status": "Go for Launch",
+ "statusAbbrev": "Go",
+ "flown": false,
+ "net": "2026-12-20T21:00:00Z",
+ "netPrecision": "MIN",
+ "missionType": "Communications",
+ "orbit": "Low Earth Orbit",
+ "customer": [
+  "SpaceX"
+ ],
+ "summary": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+ "pad": {
+  "name": "Orbital Launch Pad 2",
+  "location": "SpaceX Starbase, TX, USA"
+ },
+ "boosters": [
+  {
+   "serial": "Booster 23",
+   "flightNumber": 1,
+   "reused": false,
+   "firstFlight": null,
+   "landingAttempted": true,
+   "landingSuccess": null,
+   "landingPlace": "Orbital Launch Mount B",
+   "landingType": "Return to Launch Site",
+   "previous": null,
+   "history": [],
+   "career": null
+  }
+ ],
+ "spacecraft": [
+  {
+   "name": "Ship 43",
+   "destination": "Low Earth Orbit"
+  }
+ ],
+ "weather": {
+  "probability": null,
+  "concerns": null
+ },
+ "failReason": null,
+ "updates": [
+  {
+   "text": "FAA regulatory approval for launch received.",
+   "source": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001"
+  },
+  {
+   "text": "NET December 20, pending regulatory approval.",
+   "source": "https://www.spacex.com/launches/starship-flight-16"
+  },
+  {
+   "text": "Added launch.",
+   "source": "https://x.com/spacenotices/status/2128510909458899321"
+  }
+ ],
+ "facts": [
+  "SpaceX launch number 141 of 2026.",
+  "The world's 301st orbital launch attempt of the year.",
+  "The 5th launch from Orbital Launch Pad 2.",
+  "Booster Booster 23 flew for the 1st time (new)."
+ ],
+ "links": [
+  "https://www.spacex.com/launches/starship-flight-16"
+ ],
+ "generated": "2026-12-17T13:15:54Z",
+ "source": "Launch Library 2 (thespacedevs.com)"
+}

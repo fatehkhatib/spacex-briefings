@@ -4,9 +4,9 @@
  "name": "USSF-491",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Go for Launch",
- "statusAbbrev": "Go",
- "flown": false,
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
  "net": "2026-12-17T06:19:16Z",
  "netPrecision": "SEC",
  "missionType": "Government/Top Secret",
@@ -26,7 +26,7 @@
    "reused": true,
    "firstFlight": "2025-04-07",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "Of Course I Still Love You",
    "landingType": "Autonomous Spaceport Drone Ship",
    "previous": {
@@ -184,31 +184,28 @@
     }
    ],
    "career": {
-    "flights": 18,
-    "landings": 18,
-    "landingAttempts": 18,
+    "flights": 19,
+    "landings": 19,
+    "landingAttempts": 19,
     "firstFlight": "2025-04-07"
    }
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": null,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
   {
-   "text": "Now targeting Dec 17 at 06:19 UTC",
+   "text": "Launch success.",
    "source": "https://www.spacex.com/launches/ussf491"
   },
   {
-   "text": "Now targeting Dec 17 at 04:16 UTC",
-   "source": "https://www.spacex.com/launches/ussf491"
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
   },
   {
-   "text": "Now targeting Dec 17 at 02:25 UTC",
-   "source": "https://www.spacex.com/launches/ussf491"
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=-ViTRYm3coQ"
   }
  ],
  "facts": [
@@ -220,6 +217,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf491"
  ],
- "generated": "2026-12-17T05:59:35Z",
+ "generated": "2026-12-17T13:13:18Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
