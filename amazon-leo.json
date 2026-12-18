@@ -281,11 +281,15 @@
  ],
  "spacecraft": [],
  "weather": {
-  "probability": null,
-  "concerns": null
+  "probability": 55,
+  "concerns": "Thick Cloud Layers Rule, Cumulus Cloud Rule"
  },
  "failReason": null,
  "updates": [
+  {
+   "text": "Updated launch weather, 55% GO.",
+   "source": "https://45thweathersquadron.nebula.spaceforce.mil/assets/LaunchForecasts/Falcon%209%20KF-4%20L-1%20Forecast%20-%2019%20Dec%20Launch.pdf"
+  },
   {
    "text": "GO for launch.",
    "source": "https://www.spacex.com/launches/lf-04"
@@ -293,21 +297,17 @@
   {
    "text": "NET December.",
    "source": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/"
-  },
-  {
-   "text": "Adding launch",
-   "source": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/"
   }
  ],
  "facts": [
   "SpaceX launch number 139 of 2026.",
-  "The world's 299th orbital launch attempt of the year.",
+  "The world's 298th orbital launch attempt of the year.",
   "The 407th launch from Space Launch Complex 40.",
   "Booster B1080 flew for the 30th time."
  ],
  "links": [
   "https://www.spacex.com/launches/lf-04"
  ],
- "generated": "2026-12-18T12:55:09Z",
+ "generated": "2026-12-18T22:05:25Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
