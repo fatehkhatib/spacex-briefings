@@ -7,7 +7,7 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-19T16:35:00Z",
+ "net": "2026-12-20T20:45:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
@@ -287,15 +287,15 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Dec 20 at 20:45 UTC",
+   "source": "https://www.spacex.com/launches/sl-15-21"
+  },
+  {
    "text": "Now targeting Dec 19 at 16:35 UTC",
    "source": "https://www.spacex.com/launches/sl-15-21"
   },
   {
    "text": "GO for launch on December 18.",
-   "source": "https://www.spacex.com/launches/sl-15-21"
-  },
-  {
-   "text": "Delayed to November TBD.",
    "source": "https://www.spacex.com/launches/sl-15-21"
   }
  ],
@@ -308,6 +308,6 @@
  "links": [
   "https://www.spacex.com/launches/sl-15-21"
  ],
- "generated": "2026-12-17T22:12:31Z",
+ "generated": "2026-12-18T05:32:56Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

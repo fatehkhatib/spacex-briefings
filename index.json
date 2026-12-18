@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17T22:16:01Z",
+ "generated": "2026-12-18T05:36:26Z",
  "launches": [
   {
    "slug": "ussf-491",
@@ -13,7 +13,7 @@
    "pdfMedium": "ussf-491-medium.pdf",
    "pdfLarge": "ussf-491-large.pdf",
    "pdfXLarge": "ussf-491-xlarge.pdf",
-   "updated": "2026-12-17T22:10:12Z"
+   "updated": "2026-12-18T05:29:17Z"
   },
   {
    "slug": "ussf-321",
@@ -26,7 +26,7 @@
    "pdfMedium": "ussf-321-medium.pdf",
    "pdfLarge": "ussf-321-large.pdf",
    "pdfXLarge": "ussf-321-xlarge.pdf",
-   "updated": "2026-12-17T22:10:39Z"
+   "updated": "2026-12-18T05:29:48Z"
   },
   {
    "slug": "nrol-53",
@@ -39,7 +39,7 @@
    "pdfMedium": "nrol-53-medium.pdf",
    "pdfLarge": "nrol-53-large.pdf",
    "pdfXLarge": "nrol-53-xlarge.pdf",
-   "updated": "2026-12-17T22:10:51Z"
+   "updated": "2026-12-18T05:29:59Z"
   },
   {
    "slug": "oneweb-21",
@@ -52,7 +52,7 @@
    "pdfMedium": "oneweb-21-medium.pdf",
    "pdfLarge": "oneweb-21-large.pdf",
    "pdfXLarge": "oneweb-21-xlarge.pdf",
-   "updated": "2026-12-17T22:11:02Z"
+   "updated": "2026-12-18T05:30:31Z"
   },
   {
    "slug": "nrol-132",
@@ -65,7 +65,7 @@
    "pdfMedium": "nrol-132-medium.pdf",
    "pdfLarge": "nrol-132-large.pdf",
    "pdfXLarge": "nrol-132-xlarge.pdf",
-   "updated": "2026-12-17T22:11:14Z"
+   "updated": "2026-12-18T05:31:08Z"
   },
   {
    "slug": "chorus",
@@ -78,7 +78,7 @@
    "pdfMedium": "chorus-medium.pdf",
    "pdfLarge": "chorus-large.pdf",
    "pdfXLarge": "chorus-xlarge.pdf",
-   "updated": "2026-12-17T22:11:25Z"
+   "updated": "2026-12-18T05:31:19Z"
   },
   {
    "slug": "ussf-380",
@@ -91,7 +91,7 @@
    "pdfMedium": "ussf-380-medium.pdf",
    "pdfLarge": "ussf-380-large.pdf",
    "pdfXLarge": "ussf-380-xlarge.pdf",
-   "updated": "2026-12-17T22:11:37Z"
+   "updated": "2026-12-18T05:31:30Z"
   },
   {
    "slug": "cygnus-crs-2-ng-25",
@@ -104,7 +104,7 @@
    "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
    "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
    "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf",
-   "updated": "2026-12-17T22:11:49Z"
+   "updated": "2026-12-18T05:32:15Z"
   },
   {
    "slug": "ussf-266",
@@ -117,7 +117,7 @@
    "pdfMedium": "ussf-266-medium.pdf",
    "pdfLarge": "ussf-266-large.pdf",
    "pdfXLarge": "ussf-266-xlarge.pdf",
-   "updated": "2026-12-17T22:12:01Z"
+   "updated": "2026-12-18T05:32:27Z"
   },
   {
    "slug": "nrol-136",
@@ -130,7 +130,7 @@
    "pdfMedium": "nrol-136-medium.pdf",
    "pdfLarge": "nrol-136-large.pdf",
    "pdfXLarge": "nrol-136-xlarge.pdf",
-   "updated": "2026-12-17T22:12:15Z"
+   "updated": "2026-12-18T05:32:41Z"
   },
   {
    "slug": "amazon-leo",
@@ -143,20 +143,20 @@
    "pdfMedium": "amazon-leo-medium.pdf",
    "pdfLarge": "amazon-leo-large.pdf",
    "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-17T22:12:17Z"
+   "updated": "2026-12-18T05:32:43Z"
   },
   {
    "slug": "starlink-group-15-21",
    "name": "Starlink Group 15-21",
    "vehicle": "Falcon 9",
-   "net": "2026-12-19T16:35:00Z",
+   "net": "2026-12-20T20:45:00Z",
    "status": "Go for Launch",
    "json": "starlink-group-15-21.json",
    "pdf": "starlink-group-15-21.pdf",
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-17T22:12:31Z"
+   "updated": "2026-12-18T05:32:56Z"
   },
   {
    "slug": "starlink-group-31-3",
@@ -169,7 +169,7 @@
    "pdfMedium": "starlink-group-31-3-medium.pdf",
    "pdfLarge": "starlink-group-31-3-large.pdf",
    "pdfXLarge": "starlink-group-31-3-xlarge.pdf",
-   "updated": "2026-12-17T22:12:33Z"
+   "updated": "2026-12-18T05:32:58Z"
   }
  ]
 }
