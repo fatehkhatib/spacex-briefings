@@ -4,10 +4,10 @@
  "name": "Amazon Leo (LF-04)",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Go for Launch",
- "statusAbbrev": "Go",
+ "status": "Launch in Flight",
+ "statusAbbrev": "In Flight",
  "flown": false,
- "net": "2026-12-19T08:53:00Z",
+ "net": "2026-12-19T11:18:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
@@ -26,7 +26,7 @@
    "reused": true,
    "firstFlight": "2023-05-21",
    "landingAttempted": true,
-   "landingSuccess": null,
+   "landingSuccess": true,
    "landingPlace": "A Shortfall of Gravitas",
    "landingType": "Autonomous Spaceport Drone Ship",
    "previous": {
@@ -273,30 +273,30 @@
    ],
    "career": {
     "flights": 29,
-    "landings": 29,
-    "landingAttempts": 29,
+    "landings": 30,
+    "landingAttempts": 30,
     "firstFlight": "2023-05-21"
    }
   }
  ],
  "spacecraft": [],
  "weather": {
-  "probability": 55,
+  "probability": 70,
   "concerns": "Thick Cloud Layers Rule, Cumulus Cloud Rule"
  },
  "failReason": null,
  "updates": [
   {
-   "text": "Updated launch weather, 55% GO.",
-   "source": "https://45thweathersquadron.nebula.spaceforce.mil/assets/LaunchForecasts/Falcon%209%20KF-4%20L-1%20Forecast%20-%2019%20Dec%20Launch.pdf"
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=XjiPXy16CPo"
   },
   {
-   "text": "GO for launch.",
-   "source": "https://www.spacex.com/launches/lf-04"
+   "text": "Liftoff.",
+   "source": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
   },
   {
-   "text": "NET December.",
-   "source": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/"
+   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
+   "source": "https://www.youtube.com/watch?v=XjiPXy16CPo"
   }
  ],
  "facts": [
@@ -308,6 +308,6 @@
  "links": [
   "https://www.spacex.com/launches/lf-04"
  ],
- "generated": "2026-12-19T05:22:00Z",
+ "generated": "2026-12-19T12:17:49Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

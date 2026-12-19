@@ -1,7 +1,20 @@
 {
  "schema": 1,
- "generated": "2026-12-19T05:25:44Z",
+ "generated": "2026-12-19T12:23:29Z",
  "launches": [
+  {
+   "slug": "amazon-leo",
+   "name": "Amazon Leo (LF-04)",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-19T11:18:00Z",
+   "status": "Launch in Flight",
+   "json": "amazon-leo.json",
+   "pdf": "amazon-leo.pdf",
+   "pdfMedium": "amazon-leo-medium.pdf",
+   "pdfLarge": "amazon-leo-large.pdf",
+   "pdfXLarge": "amazon-leo-xlarge.pdf",
+   "updated": "2026-12-19T12:17:49Z"
+  },
   {
    "slug": "ussf-491",
    "name": "USSF-491",
@@ -13,7 +26,7 @@
    "pdfMedium": "ussf-491-medium.pdf",
    "pdfLarge": "ussf-491-large.pdf",
    "pdfXLarge": "ussf-491-xlarge.pdf",
-   "updated": "2026-12-19T05:19:12Z"
+   "updated": "2026-12-19T12:18:07Z"
   },
   {
    "slug": "ussf-321",
@@ -26,7 +39,7 @@
    "pdfMedium": "ussf-321-medium.pdf",
    "pdfLarge": "ussf-321-large.pdf",
    "pdfXLarge": "ussf-321-xlarge.pdf",
-   "updated": "2026-12-19T05:19:36Z"
+   "updated": "2026-12-19T12:18:20Z"
   },
   {
    "slug": "nrol-53",
@@ -39,7 +52,7 @@
    "pdfMedium": "nrol-53-medium.pdf",
    "pdfLarge": "nrol-53-large.pdf",
    "pdfXLarge": "nrol-53-xlarge.pdf",
-   "updated": "2026-12-19T05:19:50Z"
+   "updated": "2026-12-19T12:18:31Z"
   },
   {
    "slug": "oneweb-21",
@@ -52,7 +65,7 @@
    "pdfMedium": "oneweb-21-medium.pdf",
    "pdfLarge": "oneweb-21-large.pdf",
    "pdfXLarge": "oneweb-21-xlarge.pdf",
-   "updated": "2026-12-19T05:20:03Z"
+   "updated": "2026-12-19T12:18:45Z"
   },
   {
    "slug": "nrol-132",
@@ -65,7 +78,7 @@
    "pdfMedium": "nrol-132-medium.pdf",
    "pdfLarge": "nrol-132-large.pdf",
    "pdfXLarge": "nrol-132-xlarge.pdf",
-   "updated": "2026-12-19T05:20:26Z"
+   "updated": "2026-12-19T12:18:54Z"
   },
   {
    "slug": "chorus",
@@ -78,7 +91,7 @@
    "pdfMedium": "chorus-medium.pdf",
    "pdfLarge": "chorus-large.pdf",
    "pdfXLarge": "chorus-xlarge.pdf",
-   "updated": "2026-12-19T05:20:37Z"
+   "updated": "2026-12-19T12:19:06Z"
   },
   {
    "slug": "ussf-380",
@@ -91,7 +104,7 @@
    "pdfMedium": "ussf-380-medium.pdf",
    "pdfLarge": "ussf-380-large.pdf",
    "pdfXLarge": "ussf-380-xlarge.pdf",
-   "updated": "2026-12-19T05:21:13Z"
+   "updated": "2026-12-19T12:19:18Z"
   },
   {
    "slug": "cygnus-crs-2-ng-25",
@@ -104,7 +117,7 @@
    "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
    "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
    "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf",
-   "updated": "2026-12-19T05:21:29Z"
+   "updated": "2026-12-19T12:19:30Z"
   },
   {
    "slug": "ussf-266",
@@ -117,33 +130,7 @@
    "pdfMedium": "ussf-266-medium.pdf",
    "pdfLarge": "ussf-266-large.pdf",
    "pdfXLarge": "ussf-266-xlarge.pdf",
-   "updated": "2026-12-19T05:21:44Z"
-  },
-  {
-   "slug": "nrol-136",
-   "name": "NROL-136",
-   "vehicle": "Falcon 9",
-   "net": "2026-11-22T12:23:56Z",
-   "status": "Launch Successful",
-   "json": "nrol-136.json",
-   "pdf": "nrol-136.pdf",
-   "pdfMedium": "nrol-136-medium.pdf",
-   "pdfLarge": "nrol-136-large.pdf",
-   "pdfXLarge": "nrol-136-xlarge.pdf",
-   "updated": "2026-12-19T05:21:58Z"
-  },
-  {
-   "slug": "amazon-leo",
-   "name": "Amazon Leo (LF-04)",
-   "vehicle": "Falcon 9",
-   "net": "2026-12-19T08:53:00Z",
-   "status": "Go for Launch",
-   "json": "amazon-leo.json",
-   "pdf": "amazon-leo.pdf",
-   "pdfMedium": "amazon-leo-medium.pdf",
-   "pdfLarge": "amazon-leo-large.pdf",
-   "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-19T05:22:00Z"
+   "updated": "2026-12-19T12:19:42Z"
   },
   {
    "slug": "starlink-group-15-21",
@@ -156,7 +143,7 @@
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-19T05:22:14Z"
+   "updated": "2026-12-19T12:19:57Z"
   },
   {
    "slug": "starlink-group-31-3",
@@ -169,7 +156,20 @@
    "pdfMedium": "starlink-group-31-3-medium.pdf",
    "pdfLarge": "starlink-group-31-3-large.pdf",
    "pdfXLarge": "starlink-group-31-3-xlarge.pdf",
-   "updated": "2026-12-19T05:22:16Z"
+   "updated": "2026-12-19T12:19:59Z"
+  },
+  {
+   "slug": "starlink-group-15-19",
+   "name": "Starlink Group 15-19",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-23T20:02:00Z",
+   "status": "Go for Launch",
+   "json": "starlink-group-15-19.json",
+   "pdf": "starlink-group-15-19.pdf",
+   "pdfMedium": "starlink-group-15-19-medium.pdf",
+   "pdfLarge": "starlink-group-15-19-large.pdf",
+   "pdfXLarge": "starlink-group-15-19-xlarge.pdf",
+   "updated": "2026-12-19T12:23:27Z"
   }
  ]
 }
