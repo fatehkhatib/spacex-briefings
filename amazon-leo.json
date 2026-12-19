@@ -4,9 +4,9 @@
  "name": "Amazon Leo (LF-04)",
  "vehicle": "Falcon 9",
  "configuration": "Falcon 9",
- "status": "Launch in Flight",
- "statusAbbrev": "In Flight",
- "flown": false,
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
  "net": "2026-12-19T11:18:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
@@ -272,7 +272,7 @@
     }
    ],
    "career": {
-    "flights": 29,
+    "flights": 30,
     "landings": 30,
     "landingAttempts": 30,
     "firstFlight": "2023-05-21"
@@ -280,12 +280,13 @@
   }
  ],
  "spacecraft": [],
- "weather": {
-  "probability": 70,
-  "concerns": "Thick Cloud Layers Rule, Cumulus Cloud Rule"
- },
+ "weather": null,
  "failReason": null,
  "updates": [
+  {
+   "text": "Launch success.",
+   "source": "https://x.com/AmazonLeo/status/2134275841211203685"
+  },
   {
    "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
    "source": "https://www.youtube.com/watch?v=XjiPXy16CPo"
@@ -293,10 +294,6 @@
   {
    "text": "Liftoff.",
    "source": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
-  },
-  {
-   "text": "Unofficial Re-stream by SPACE AFFAIRS has started",
-   "source": "https://www.youtube.com/watch?v=XjiPXy16CPo"
   }
  ],
  "facts": [
@@ -308,6 +305,6 @@
  "links": [
   "https://www.spacex.com/launches/lf-04"
  ],
- "generated": "2026-12-19T12:17:49Z",
+ "generated": "2026-12-19T21:23:50Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
