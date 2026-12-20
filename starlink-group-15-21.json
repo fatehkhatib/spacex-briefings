@@ -7,8 +7,8 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-20T20:59:29Z",
- "netPrecision": "SEC",
+ "net": "2026-12-23T20:02:00Z",
+ "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
  "customer": [
@@ -127,7 +127,7 @@
  "failReason": null,
  "updates": [
   {
-   "text": "Now targeting Dec 20 at 20:59 UTC",
+   "text": "Now targeting Dec 23 at 20:02 UTC",
    "source": "https://www.spacex.com/launches/sl-15-21"
   },
   {
@@ -135,19 +135,19 @@
    "source": "https://www.spacex.com/launches/sl-15-21"
   },
   {
-   "text": "Now targeting Dec 20 at 20:45 UTC",
+   "text": "Now targeting Dec 20 at 20:59 UTC",
    "source": "https://www.spacex.com/launches/sl-15-21"
   }
  ],
  "facts": [
-  "SpaceX launch number 140 of 2026.",
-  "The world's 299th orbital launch attempt of the year.",
+  "SpaceX launch number 141 of 2026.",
+  "The world's 305th orbital launch attempt of the year.",
   "The 318th launch from Space Launch Complex 4E.",
   "Booster B1095 flew for the 10th time."
  ],
  "links": [
   "https://www.spacex.com/launches/sl-15-21"
  ],
- "generated": "2026-12-20T12:28:20Z",
+ "generated": "2026-12-20T21:46:03Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

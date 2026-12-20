@@ -7,7 +7,7 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-20T21:00:00Z",
+ "net": "2026-12-21T21:00:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
@@ -47,27 +47,27 @@
  "failReason": null,
  "updates": [
   {
-   "text": "FAA regulatory approval for launch received.",
-   "source": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001"
+   "text": "Confirmed rescheduling for December 21.",
+   "source": "https://x.com/SpaceX/status/2134762953823904135"
   },
   {
-   "text": "NET December 20, pending regulatory approval.",
-   "source": "https://www.spacex.com/launches/starship-flight-16"
+   "text": "Scrubbed for the day.",
+   "source": "https://x.com/i/broadcasts/2MELkbklKBlopK"
   },
   {
-   "text": "Added launch.",
-   "source": "https://x.com/spacenotices/status/2128510909458899321"
+   "text": "Hold at T-20 minutes due to GSE issue.",
+   "source": "https://x.com/i/broadcasts/2MELkbklKBlopK"
   }
  ],
  "facts": [
-  "SpaceX launch number 141 of 2026.",
-  "The world's 300th orbital launch attempt of the year.",
+  "SpaceX launch number 140 of 2026.",
+  "The world's 301st orbital launch attempt of the year.",
   "The 5th launch from Orbital Launch Pad 2.",
   "Booster Booster 23 flew for the 1st time (new)."
  ],
  "links": [
   "https://www.spacex.com/launches/starship-flight-16"
  ],
- "generated": "2026-12-20T12:28:23Z",
+ "generated": "2026-12-20T21:42:35Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
