@@ -7,8 +7,8 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-21T21:00:00Z",
- "netPrecision": "MIN",
+ "net": "2026-12-21T21:01:35Z",
+ "netPrecision": "SEC",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
  "customer": [
@@ -47,15 +47,15 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Dec 21 at 21:01 UTC",
+   "source": "https://www.spacex.com/launches/starship-flight-16"
+  },
+  {
    "text": "Confirmed rescheduling for December 21.",
    "source": "https://x.com/SpaceX/status/2134762953823904135"
   },
   {
    "text": "Scrubbed for the day.",
-   "source": "https://x.com/i/broadcasts/2MELkbklKBlopK"
-  },
-  {
-   "text": "Hold at T-20 minutes due to GSE issue.",
    "source": "https://x.com/i/broadcasts/2MELkbklKBlopK"
   }
  ],
@@ -68,6 +68,6 @@
  "links": [
   "https://www.spacex.com/launches/starship-flight-16"
  ],
- "generated": "2026-12-21T05:48:17Z",
+ "generated": "2026-12-21T15:34:06Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
