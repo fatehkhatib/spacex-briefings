@@ -4,9 +4,9 @@
  "name": "Starlink Group 31-3 (Starship Flight 16)",
  "vehicle": "Starship",
  "configuration": "Starship",
- "status": "Payload Deployed",
- "statusAbbrev": "Deployed",
- "flown": false,
+ "status": "Launch Successful",
+ "statusAbbrev": "Success",
+ "flown": true,
  "net": "2026-12-21T21:13:57Z",
  "netPrecision": "SEC",
  "missionType": "Communications",
@@ -40,12 +40,13 @@
    "destination": "Low Earth Orbit"
   }
  ],
- "weather": {
-  "probability": 100,
-  "concerns": null
- },
+ "weather": null,
  "failReason": null,
  "updates": [
+  {
+   "text": "Ship 43 has landed.",
+   "source": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+  },
   {
    "text": "Tweaked actual T-0 (see livestream at T+35:00).",
    "source": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
@@ -53,10 +54,6 @@
   {
    "text": "All Starlink satellites have been deployed.",
    "source": "https://x.com/spacex/status/2135140756843069584"
-  },
-  {
-   "text": "Tweaked actual T-0.",
-   "source": "https://www.spacex.com/launches/starship-flight-16"
   }
  ],
  "facts": [
@@ -68,6 +65,6 @@
  "links": [
   "https://www.spacex.com/launches/starship-flight-16"
  ],
- "generated": "2026-12-22T14:09:42Z",
+ "generated": "2026-12-22T23:11:35Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }

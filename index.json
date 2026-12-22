@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated": "2026-12-22T14:15:10Z",
+ "generated": "2026-12-22T23:17:00Z",
  "launches": [
   {
    "slug": "starlink-group-31-3",
    "name": "Starlink Group 31-3 (Starship Flight 16)",
    "vehicle": "Starship",
    "net": "2026-12-21T21:13:57Z",
-   "status": "Payload Deployed",
+   "status": "Launch Successful",
    "json": "starlink-group-31-3.json",
    "pdf": "starlink-group-31-3.pdf",
    "pdfMedium": "starlink-group-31-3-medium.pdf",
    "pdfLarge": "starlink-group-31-3-large.pdf",
    "pdfXLarge": "starlink-group-31-3-xlarge.pdf",
-   "updated": "2026-12-22T14:09:42Z"
+   "updated": "2026-12-22T23:11:35Z"
   },
   {
    "slug": "amazon-leo",
@@ -26,7 +26,7 @@
    "pdfMedium": "amazon-leo-medium.pdf",
    "pdfLarge": "amazon-leo-large.pdf",
    "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-22T14:13:14Z"
+   "updated": "2026-12-22T23:15:05Z"
   },
   {
    "slug": "ussf-491",
@@ -39,7 +39,7 @@
    "pdfMedium": "ussf-491-medium.pdf",
    "pdfLarge": "ussf-491-large.pdf",
    "pdfXLarge": "ussf-491-xlarge.pdf",
-   "updated": "2026-12-22T14:13:25Z"
+   "updated": "2026-12-22T23:15:24Z"
   },
   {
    "slug": "ussf-321",
@@ -52,7 +52,7 @@
    "pdfMedium": "ussf-321-medium.pdf",
    "pdfLarge": "ussf-321-large.pdf",
    "pdfXLarge": "ussf-321-xlarge.pdf",
-   "updated": "2026-12-22T14:13:37Z"
+   "updated": "2026-12-22T23:15:38Z"
   },
   {
    "slug": "nrol-53",
@@ -65,7 +65,7 @@
    "pdfMedium": "nrol-53-medium.pdf",
    "pdfLarge": "nrol-53-large.pdf",
    "pdfXLarge": "nrol-53-xlarge.pdf",
-   "updated": "2026-12-22T14:13:47Z"
+   "updated": "2026-12-22T23:15:48Z"
   },
   {
    "slug": "oneweb-21",
@@ -78,7 +78,7 @@
    "pdfMedium": "oneweb-21-medium.pdf",
    "pdfLarge": "oneweb-21-large.pdf",
    "pdfXLarge": "oneweb-21-xlarge.pdf",
-   "updated": "2026-12-22T14:14:00Z"
+   "updated": "2026-12-22T23:15:59Z"
   },
   {
    "slug": "nrol-132",
@@ -91,7 +91,7 @@
    "pdfMedium": "nrol-132-medium.pdf",
    "pdfLarge": "nrol-132-large.pdf",
    "pdfXLarge": "nrol-132-xlarge.pdf",
-   "updated": "2026-12-22T14:14:13Z"
+   "updated": "2026-12-22T23:16:10Z"
   },
   {
    "slug": "chorus",
@@ -104,7 +104,7 @@
    "pdfMedium": "chorus-medium.pdf",
    "pdfLarge": "chorus-large.pdf",
    "pdfXLarge": "chorus-xlarge.pdf",
-   "updated": "2026-12-22T14:14:25Z"
+   "updated": "2026-12-22T23:16:21Z"
   },
   {
    "slug": "ussf-380",
@@ -117,7 +117,7 @@
    "pdfMedium": "ussf-380-medium.pdf",
    "pdfLarge": "ussf-380-large.pdf",
    "pdfXLarge": "ussf-380-xlarge.pdf",
-   "updated": "2026-12-22T14:14:37Z"
+   "updated": "2026-12-22T23:16:32Z"
   },
   {
    "slug": "cygnus-crs-2-ng-25",
@@ -130,7 +130,7 @@
    "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
    "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
    "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf",
-   "updated": "2026-12-22T14:14:50Z"
+   "updated": "2026-12-22T23:16:42Z"
   },
   {
    "slug": "starlink-group-15-21",
@@ -143,7 +143,7 @@
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-22T14:15:01Z"
+   "updated": "2026-12-22T23:16:52Z"
   },
   {
    "slug": "ussf-494",
@@ -156,7 +156,7 @@
    "pdfMedium": "ussf-494-medium.pdf",
    "pdfLarge": "ussf-494-large.pdf",
    "pdfXLarge": "ussf-494-xlarge.pdf",
-   "updated": "2026-12-22T14:15:04Z"
+   "updated": "2026-12-22T23:16:55Z"
   },
   {
    "slug": "starlink-group-15-19",
@@ -169,7 +169,7 @@
    "pdfMedium": "starlink-group-15-19-medium.pdf",
    "pdfLarge": "starlink-group-15-19-large.pdf",
    "pdfXLarge": "starlink-group-15-19-xlarge.pdf",
-   "updated": "2026-12-22T14:15:07Z"
+   "updated": "2026-12-22T23:16:57Z"
   }
  ]
 }
