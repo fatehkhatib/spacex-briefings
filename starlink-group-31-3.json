@@ -7,7 +7,7 @@
  "status": "Payload Deployed",
  "statusAbbrev": "Deployed",
  "flown": false,
- "net": "2026-12-21T21:13:56Z",
+ "net": "2026-12-21T21:13:57Z",
  "netPrecision": "SEC",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
@@ -47,16 +47,16 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Tweaked actual T-0 (see livestream at T+35:00).",
+   "source": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+  },
+  {
    "text": "All Starlink satellites have been deployed.",
    "source": "https://x.com/spacex/status/2135140756843069584"
   },
   {
    "text": "Tweaked actual T-0.",
    "source": "https://www.spacex.com/launches/starship-flight-16"
-  },
-  {
-   "text": "Liftoff.",
-   "source": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
   }
  ],
  "facts": [
@@ -68,6 +68,6 @@
  "links": [
   "https://www.spacex.com/launches/starship-flight-16"
  ],
- "generated": "2026-12-22T00:41:04Z",
+ "generated": "2026-12-22T14:09:42Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
