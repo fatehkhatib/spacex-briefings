@@ -7,7 +7,7 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-23T20:02:00Z",
+ "net": "2026-12-30T18:21:00Z",
  "netPrecision": "MIN",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
@@ -175,27 +175,27 @@
  "failReason": null,
  "updates": [
   {
-   "text": "Now targeting Dec 23 at 20:02 UTC",
+   "text": "Tweaked launch window for December 30 per new launch stream starting time.",
+   "source": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
+  },
+  {
+   "text": "Now targeting Dec 30",
    "source": "https://www.spacex.com/launches/sl-15-19"
   },
   {
-   "text": "Added launch window for December 22.",
-   "source": "https://forum.nasaspaceflight.com/index.php?topic=66686.msg2848077#msg2848077"
-  },
-  {
-   "text": "Now targeting December 22",
+   "text": "Now targeting Dec 23 at 20:02 UTC",
    "source": "https://www.spacex.com/launches/sl-15-19"
   }
  ],
  "facts": [
-  "SpaceX launch number 142 of 2026.",
-  "The world's 305th orbital launch attempt of the year.",
-  "The 319th launch from Space Launch Complex 4E.",
+  "SpaceX launch number 143 of 2026.",
+  "The world's 311th orbital launch attempt of the year.",
+  "The 320th launch from Space Launch Complex 4E.",
   "Booster B1097 flew for the 16th time."
  ],
  "links": [
   "https://www.spacex.com/launches/sl-15-19"
  ],
- "generated": "2026-12-20T12:31:52Z",
+ "generated": "2026-12-22T00:47:11Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
