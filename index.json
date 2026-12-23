@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23T14:01:51Z",
+ "generated": "2026-12-23T14:19:56Z",
  "launches": [
   {
    "slug": "starlink-group-31-3",
@@ -13,7 +13,7 @@
    "pdfMedium": "starlink-group-31-3-medium.pdf",
    "pdfLarge": "starlink-group-31-3-large.pdf",
    "pdfXLarge": "starlink-group-31-3-xlarge.pdf",
-   "updated": "2026-12-23T13:55:08Z"
+   "updated": "2026-12-23T14:18:33Z"
   },
   {
    "slug": "amazon-leo",
@@ -156,7 +156,7 @@
    "pdfMedium": "ussf-494-medium.pdf",
    "pdfLarge": "ussf-494-large.pdf",
    "pdfXLarge": "ussf-494-xlarge.pdf",
-   "updated": "2026-12-23T14:01:45Z"
+   "updated": "2026-12-23T14:19:51Z"
   },
   {
    "slug": "starlink-group-15-19",

@@ -31,7 +31,12 @@
    "landingType": "Return to Launch Site",
    "previous": null,
    "history": [],
-   "career": null
+   "career": {
+    "flights": 1,
+    "landings": 1,
+    "landingAttempts": 1,
+    "firstFlight": "2026-12-21"
+   }
   }
  ],
  "spacecraft": [
@@ -65,6 +70,6 @@
  "links": [
   "https://www.spacex.com/launches/starship-flight-16"
  ],
- "generated": "2026-12-23T13:55:08Z",
+ "generated": "2026-12-23T14:18:33Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
