@@ -11,15 +11,17 @@ from Launch Library 2 once and writes, into ./site/:
 ./site/ is what gets published (GitHub Pages). Re-run to refresh; it only
 needs to be run by the developer, never by users.
 
-    python3 build.py [--past 10] [--next 3]
+    python3 build.py [--past 10] [--next 3] [--force]
+
+A briefing whose data hasn't changed keeps its files, so nothing is published
+again for no reason. After changing the PDF design, run with --force.
 
 Needs only the standard library plus Google Chrome (for the PDFs).
 """
-import argparse, html, json, os, re, subprocess, sys, tempfile
+import argparse, html, json, os, re, shutil, subprocess, sys, tempfile, time
 from datetime import datetime, timezone
 
 API = "https://ll.thespacedevs.com/2.3.0"
-import shutil
 CHROME = (os.environ.get("CHROME")
           or ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
               if os.path.exists("/Applications/Google Chrome.app") else None)
@@ -27,24 +29,23 @@ CHROME = (os.environ.get("CHROME")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get("SITE_DIR") or os.path.join(HERE, "site")
 SCHEMA = 1
+# Same rule as the app (`APILaunch.outcome`): lifted off, whatever the result.
+FLOWN = ("Success", "Failure", "Partial Failure", "In Flight", "Deployed", "Payload Deployed")
 
 
-def get(path):
-    # curl, because the python.org build of Python often lacks CA certificates.
-    out = subprocess.run(["curl", "-sf", "--max-time", "60", "-A", "launch-briefings/1", API + path],
-                         check=True, capture_output=True).stdout
-    return json.loads(out)
-
-
-def get_retry(path, tries=4):
-    """The free API is rate limited: wait and retry instead of failing the build."""
-    import time
+def get(path, tries=4):
+    """One API call. The free API is rate limited, so it waits and retries;
+    raises subprocess.CalledProcessError when every try failed."""
     for i in range(tries):
         try:
-            return get(path)
+            # curl, because the python.org build of Python often lacks CA certificates.
+            out = subprocess.run(["curl", "-sf", "--max-time", "60", "-A", "launch-briefings/1", API + path],
+                                 check=True, capture_output=True).stdout
+            return json.loads(out)
         except subprocess.CalledProcessError:
+            if i == tries - 1:
+                raise
             time.sleep(20 * (i + 1))
-    return None
 
 
 _history_cache = {}
@@ -52,11 +53,10 @@ _history_cache = {}
 
 def booster_history(serial, this_net):
     """Every flight of one booster (newest first) plus a career summary."""
-    key = serial
-    if key not in _history_cache:
-        data = get_retry(f"/launches/previous/?serial_number={serial}&lsp__id=121&mode=detailed&limit=100")
+    if serial not in _history_cache:
+        data = get(f"/launches/previous/?serial_number={serial}&lsp__id=121&mode=detailed&limit=100")
         flights, career = [], None
-        for r in (data or {}).get("results", []):
+        for r in data["results"]:
             for st in r["rocket"].get("launcher_stage") or []:
                 l = st.get("launcher") or {}
                 if l.get("serial_number") != serial:
@@ -71,10 +71,9 @@ def booster_history(serial, this_net):
                     "landingSuccess": land.get("success"),
                     "landingPlace": (land.get("landing_location") or {}).get("name"),
                 })
-        _history_cache[key] = {"flights": flights, "career": career}
-        import time
+        _history_cache[serial] = {"flights": flights, "career": career}
         time.sleep(6)
-    c = _history_cache[key]
+    c = _history_cache[serial]
     flights = [f for f in c["flights"] if f["net"] < this_net]   # strictly before this launch
     career = c["career"]
     return {
@@ -87,6 +86,10 @@ def booster_history(serial, this_net):
             "firstFlight": (career.get("first_launch_date") or "")[:10] or None,
         } if career else None,
     }
+
+
+def timestamp():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def slugify(name):
@@ -107,12 +110,10 @@ def short(text, n=420):
 
 
 def briefing(r):
-    now = datetime.now(timezone.utc)
     status = r["status"]["abbrev"]
-    flown = status in ("Success", "Failure", "Partial Failure")
+    flown = status in FLOWN
     cfg = r["rocket"]["configuration"]
     vehicle = cfg.get("name") or "Falcon 9"
-    family = {"Falcon 9": "Falcon 9", "Falcon Heavy": "Falcon Heavy", "Starship": "Starship"}.get(vehicle, vehicle)
     m = r.get("mission") or {}
     pad = r.get("pad") or {}
     loc = (pad.get("location") or {}).get("name", "")
@@ -135,10 +136,7 @@ def briefing(r):
 
     for bst in boosters:
         if bst["serial"]:
-            h = booster_history(bst["serial"], r["net"]) or {}
-            bst["previous"] = h.get("previous")
-            bst["history"] = h.get("history")
-            bst["career"] = h.get("career")
+            bst.update(booster_history(bst["serial"], r["net"]))
 
     craft = []
     for sc in (r["rocket"].get("spacecraft_stage") or []):
@@ -160,15 +158,12 @@ def briefing(r):
     for b in boosters:
         if b["serial"] and b["flightNumber"]:
             facts.append(f"Booster {b['serial']} flew for the {ordinal(b['flightNumber'])} time" + (" (new)." if b["flightNumber"] == 1 else "."))
-    if r.get("pad_turnaround"):
-        pass
 
-    pending = r.get("probability")
     return {
         "schema": SCHEMA,
         "slug": slugify(r["name"]),
         "name": r["name"].split("|")[-1].strip(),
-        "vehicle": family,
+        "vehicle": vehicle,
         "configuration": vehicle,
         "status": r["status"]["name"],
         "statusAbbrev": status,
@@ -182,12 +177,12 @@ def briefing(r):
         "pad": {"name": pad.get("name"), "location": loc},
         "boosters": boosters,
         "spacecraft": craft,
-        "weather": {"probability": pending, "concerns": r.get("weather_concerns")} if not flown else None,
+        "weather": {"probability": r.get("probability"), "concerns": r.get("weather_concerns")} if not flown else None,
         "failReason": r.get("failreason") or None,
         "updates": updates,
         "facts": facts,
         "links": [x.get("url") for x in (r.get("info_urls") or [])[:3] if x.get("url")],
-        "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated": timestamp(),
         "source": "Launch Library 2 (thespacedevs.com)",
     }
 
@@ -256,7 +251,6 @@ def landing_badge(attempted, success, place=None):
     return f"<span class='badge {cls}'>{txt}</span>" + (f" <span class='muted'>{esc(place)}</span>" if place else "")
 
 
-
 PALETTE = ["#1d5fd1", "#e8742c", "#1a9e73", "#7a4fd6", "#d6457a"]
 
 
@@ -312,7 +306,7 @@ def chart_svg(boosters, this_net, accent):
 
 def pdf_html(b, scale=1.2):
     if b["flown"]:
-        grad, pill, accent = "linear-gradient(120deg,#0b1f4d,#1d5fd1 60%,#38b6ff)", "#1f9d63" if b["statusAbbrev"] == "Success" else "#d64545", "#1d5fd1"
+        grad, pill, accent = "linear-gradient(120deg,#0b1f4d,#1d5fd1 60%,#38b6ff)", "#d64545" if "Failure" in b["statusAbbrev"] else "#1f9d63", "#1d5fd1"
     else:
         grad, pill, accent = "linear-gradient(120deg,#5b2a86,#d6457a 60%,#ff9a5a)", "#e0902b", "#b8399a"
     cells = [
@@ -391,11 +385,13 @@ def pdf_html(b, scale=1.2):
 
 
 def make_pdf(b, path, scale=1.2):
-    with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
+    with tempfile.NamedTemporaryFile("w", suffix=".html", encoding="utf-8", delete=False) as f:
         f.write(pdf_html(b, scale))
         tmp = f.name
     try:
-        subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+        # GitHub's runners can't use Chrome's sandbox; anywhere else keep it.
+        sandbox = ["--no-sandbox"] if os.environ.get("CI") else []
+        subprocess.run([CHROME, "--headless=new", *sandbox, "--disable-gpu", "--no-pdf-header-footer",
                         f"--print-to-pdf={path}", "file://" + tmp],
                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=90)
     finally:
@@ -405,39 +401,80 @@ def make_pdf(b, path, scale=1.2):
 EDITIONS = [("pdf", "", 1.0), ("pdfMedium", "-medium", 1.2), ("pdfLarge", "-large", 1.5), ("pdfXLarge", "-xlarge", 1.9)]
 
 
-def write_editions(b, base):
-    """Regular / medium / large executive PDFs; returns the index fields."""
-    out = {}
-    for key, suffix, scale in EDITIONS:
-        make_pdf(b, f"{base}{suffix}.pdf", scale)
-        out[key] = f"{b['slug']}{suffix}.pdf"
-    return out
+def read_json(path):
+    """A file from an earlier build, or None."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def write_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=1, ensure_ascii=False)
+
+
+def edition_files(slug):
+    """Regular / medium / large executive PDFs, as the index lists them."""
+    return {key: f"{slug}{suffix}.pdf" for key, suffix, _ in EDITIONS}
+
+
+def unchanged(old, new):
+    """True when only the time of writing differs."""
+    return old is not None and {**old, "generated": None} == {**new, "generated": None}
+
+
+def publish(b, force=False):
+    """Writes one briefing's files if its data changed; returns its index entry."""
+    path = os.path.join(SITE, b["slug"] + ".json")
+    files = edition_files(b["slug"])
+    old = read_json(path)
+    complete = all(os.path.exists(os.path.join(SITE, f)) for f in files.values())
+    if unchanged(old, b) and complete and not force:
+        b = old
+        print("unchanged", b["slug"])
+    else:
+        for key, _, scale in EDITIONS:
+            make_pdf(b, os.path.join(SITE, files[key]), scale)
+        # Last, so a build that dies on a PDF is not taken for a finished one.
+        write_json(path, b)
+        print("built", b["slug"])
+    return {"slug": b["slug"], "name": b["name"], "vehicle": b["vehicle"], "net": b["net"],
+            "status": b["status"], "json": os.path.basename(path), **files, "updated": b["generated"]}
+
+
+def remove_dropped(old_index, new_index):
+    """Deletes the files of briefings the last index listed and this one doesn't."""
+    keep = {e["slug"] for e in new_index}
+    for e in old_index:
+        if e["slug"] not in keep:
+            for f in [e["slug"] + ".json", *edition_files(e["slug"]).values()]:
+                if os.path.exists(os.path.join(SITE, f)):
+                    os.unlink(os.path.join(SITE, f))
+            print("removed", e["slug"])
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--past", type=int, default=10)
     ap.add_argument("--next", type=int, default=3)
+    ap.add_argument("--force", action="store_true", help="rebuild every PDF, changed or not")
     a = ap.parse_args()
 
     past = get(f"/launches/previous/?lsp__id=121&mode=detailed&limit={a.past}")["results"]
     nxt = [r for r in get(f"/launches/upcoming/?lsp__id=121&mode=detailed&limit={a.next + 3}")["results"]
            if r["status"]["abbrev"] in ("Go", "TBC")][: a.next]
+    # Fetch everything first: if the API gives up, the published files stay as they were.
+    briefings = [briefing(r) for r in past + nxt]
+
     os.makedirs(SITE, exist_ok=True)
-    index = []
-    for r in past + nxt:
-        b = briefing(r)
-        base = os.path.join(SITE, b["slug"])
-        with open(base + ".json", "w") as f:
-            json.dump(b, f, indent=1, ensure_ascii=False)
-        files = write_editions(b, base)
-        index.append({"slug": b["slug"], "name": b["name"], "vehicle": b["vehicle"], "net": b["net"],
-                      "status": b["status"], "json": f"{b['slug']}.json", **files,
-                      "updated": b["generated"]})
-        print("built", b["slug"])
-    with open(os.path.join(SITE, "index.json"), "w") as f:
-        json.dump({"schema": SCHEMA, "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                   "launches": index}, f, indent=1, ensure_ascii=False)
+    index_path = os.path.join(SITE, "index.json")
+    old = (read_json(index_path) or {}).get("launches", [])
+    index = [publish(b, a.force) for b in briefings]
+    if index != old:
+        write_json(index_path, {"schema": SCHEMA, "generated": timestamp(), "launches": index})
+        remove_dropped(old, index)
     open(os.path.join(SITE, ".nojekyll"), "w").close()
 
 
