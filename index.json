@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23T14:19:56Z",
+ "generated": "2026-12-23T23:03:16Z",
  "launches": [
   {
    "slug": "starlink-group-31-3",
@@ -136,14 +136,14 @@
    "slug": "starlink-group-15-21",
    "name": "Starlink Group 15-21",
    "vehicle": "Falcon 9",
-   "net": "2026-12-23T20:02:00Z",
+   "net": "2026-12-23T23:08:47Z",
    "status": "Go for Launch",
    "json": "starlink-group-15-21.json",
    "pdf": "starlink-group-15-21.pdf",
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-23T14:01:42Z"
+   "updated": "2026-12-23T23:03:10Z"
   },
   {
    "slug": "ussf-494",
@@ -169,7 +169,7 @@
    "pdfMedium": "starlink-group-15-19-medium.pdf",
    "pdfLarge": "starlink-group-15-19-large.pdf",
    "pdfXLarge": "starlink-group-15-19-xlarge.pdf",
-   "updated": "2026-12-23T14:01:48Z"
+   "updated": "2026-12-23T23:03:10Z"
   }
  ]
 }
