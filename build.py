@@ -19,6 +19,7 @@ again for no reason. After changing the PDF design, run with --force.
 Needs only the standard library plus Google Chrome (for the PDFs).
 """
 import argparse, html, json, os, re, shutil, subprocess, sys, tempfile, time
+from urllib.parse import quote
 from datetime import datetime, timezone
 
 API = "https://ll.thespacedevs.com/2.3.0"
@@ -54,7 +55,7 @@ _history_cache = {}
 def booster_history(serial, this_net):
     """Every flight of one booster (newest first) plus a career summary."""
     if serial not in _history_cache:
-        data = get(f"/launches/previous/?serial_number={serial}&lsp__id=121&mode=detailed&limit=100")
+        data = get(f"/launches/previous/?serial_number={quote(serial)}&lsp__id=121&mode=detailed&limit=100")
         flights, career = [], None
         for r in data["results"]:
             for st in r["rocket"].get("launcher_stage") or []:
