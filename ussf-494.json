@@ -7,7 +7,7 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-28T01:48:00Z",
+ "net": "2026-12-30T01:20:00Z",
  "netPrecision": "MIN",
  "missionType": "Government/Top Secret",
  "orbit": "Low Earth Orbit",
@@ -271,6 +271,10 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Dec 30 at 01:20 UTC",
+   "source": "https://www.spacex.com/launches/ussf494"
+  },
+  {
    "text": "GO for launch.",
    "source": "https://www.spacex.com/launches/ussf494"
   },
@@ -288,6 +292,6 @@
  "links": [
   "https://www.spacex.com/launches/ussf494"
  ],
- "generated": "2026-12-23T14:19:51Z",
+ "generated": "2026-12-24T23:01:12Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
