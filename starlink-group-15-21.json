@@ -7,8 +7,8 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-26T19:18:00Z",
- "netPrecision": "MIN",
+ "net": "2026-12-26T20:00:00Z",
+ "netPrecision": "SEC",
  "missionType": "Communications",
  "orbit": "Low Earth Orbit",
  "customer": [
@@ -127,16 +127,16 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Dec 26 at 20:00 UTC",
+   "source": "https://www.spacex.com/launches/sl-15-21"
+  },
+  {
    "text": "Now targeting Dec 26 at 19:18 UTC",
    "source": "https://www.spacex.com/launches/sl-15-21"
   },
   {
    "text": "Now targeting Dec 24 at 19:47 UTC",
    "source": "https://www.spacex.com/launches/sl-15-21"
-  },
-  {
-   "text": "Hold due to aircraft in range.",
-   "source": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
   }
  ],
  "facts": [
@@ -148,6 +148,6 @@
  "links": [
   "https://www.spacex.com/launches/sl-15-21"
  ],
- "generated": "2026-12-25T13:57:33Z",
+ "generated": "2026-12-25T23:00:28Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
