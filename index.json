@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24T23:01:17Z",
+ "generated": "2026-12-25T13:57:50Z",
  "launches": [
   {
    "slug": "starlink-group-31-3",
@@ -143,7 +143,7 @@
    "pdfMedium": "starlink-group-15-21-medium.pdf",
    "pdfLarge": "starlink-group-15-21-large.pdf",
    "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-24T06:14:25Z"
+   "updated": "2026-12-25T13:57:33Z"
   },
   {
    "slug": "ussf-494",
@@ -156,7 +156,7 @@
    "pdfMedium": "ussf-494-medium.pdf",
    "pdfLarge": "ussf-494-large.pdf",
    "pdfXLarge": "ussf-494-xlarge.pdf",
-   "updated": "2026-12-24T23:01:12Z"
+   "updated": "2026-12-25T13:57:33Z"
   },
   {
    "slug": "starlink-group-15-19",
@@ -169,7 +169,7 @@
    "pdfMedium": "starlink-group-15-19-medium.pdf",
    "pdfLarge": "starlink-group-15-19-large.pdf",
    "pdfXLarge": "starlink-group-15-19-xlarge.pdf",
-   "updated": "2026-12-24T23:01:12Z"
+   "updated": "2026-12-25T13:57:33Z"
   }
  ]
 }
