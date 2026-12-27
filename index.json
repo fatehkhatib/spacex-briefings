@@ -1,7 +1,20 @@
 {
  "schema": 1,
- "generated": "2026-12-26T21:56:25Z",
+ "generated": "2026-12-27T05:52:29Z",
  "launches": [
+  {
+   "slug": "starlink-group-15-21",
+   "name": "Starlink Group 15-21",
+   "vehicle": "Falcon 9",
+   "net": "2026-12-26T22:28:02Z",
+   "status": "Launch Successful",
+   "json": "starlink-group-15-21.json",
+   "pdf": "starlink-group-15-21.pdf",
+   "pdfMedium": "starlink-group-15-21-medium.pdf",
+   "pdfLarge": "starlink-group-15-21-large.pdf",
+   "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
+   "updated": "2026-12-27T05:51:19Z"
+  },
   {
    "slug": "starlink-group-31-3",
    "name": "Starlink Group 31-3 (Starship Flight 16)",
@@ -78,7 +91,7 @@
    "pdfMedium": "oneweb-21-medium.pdf",
    "pdfLarge": "oneweb-21-large.pdf",
    "pdfXLarge": "oneweb-21-xlarge.pdf",
-   "updated": "2026-12-23T13:59:34Z"
+   "updated": "2026-12-27T05:51:57Z"
   },
   {
    "slug": "nrol-132",
@@ -118,32 +131,6 @@
    "pdfLarge": "ussf-380-large.pdf",
    "pdfXLarge": "ussf-380-xlarge.pdf",
    "updated": "2026-12-23T14:00:30Z"
-  },
-  {
-   "slug": "cygnus-crs-2-ng-25",
-   "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "vehicle": "Falcon 9",
-   "net": "2026-11-29T15:47:23Z",
-   "status": "Launch Successful",
-   "json": "cygnus-crs-2-ng-25.json",
-   "pdf": "cygnus-crs-2-ng-25.pdf",
-   "pdfMedium": "cygnus-crs-2-ng-25-medium.pdf",
-   "pdfLarge": "cygnus-crs-2-ng-25-large.pdf",
-   "pdfXLarge": "cygnus-crs-2-ng-25-xlarge.pdf",
-   "updated": "2026-12-23T14:01:13Z"
-  },
-  {
-   "slug": "starlink-group-15-21",
-   "name": "Starlink Group 15-21",
-   "vehicle": "Falcon 9",
-   "net": "2026-12-26T22:28:02Z",
-   "status": "Go for Launch",
-   "json": "starlink-group-15-21.json",
-   "pdf": "starlink-group-15-21.pdf",
-   "pdfMedium": "starlink-group-15-21-medium.pdf",
-   "pdfLarge": "starlink-group-15-21-large.pdf",
-   "pdfXLarge": "starlink-group-15-21-xlarge.pdf",
-   "updated": "2026-12-26T21:56:19Z"
   },
   {
    "slug": "ussf-494",

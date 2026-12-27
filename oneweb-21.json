@@ -104,9 +104,9 @@
     }
    ],
    "career": {
-    "flights": 9,
-    "landings": 9,
-    "landingAttempts": 9,
+    "flights": 10,
+    "landings": 10,
+    "landingAttempts": 10,
     "firstFlight": "2025-05-21"
    }
   }
@@ -137,6 +137,6 @@
  "links": [
   "https://www.spacex.com/launches/oneweblaunch21"
  ],
- "generated": "2026-12-23T13:59:34Z",
+ "generated": "2026-12-27T05:51:57Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
