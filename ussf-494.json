@@ -7,8 +7,8 @@
  "status": "Go for Launch",
  "statusAbbrev": "Go",
  "flown": false,
- "net": "2026-12-30T01:28:11Z",
- "netPrecision": "SEC",
+ "net": "2027-01-04T00:11:00Z",
+ "netPrecision": "MIN",
  "missionType": "Government/Top Secret",
  "orbit": "Low Earth Orbit",
  "customer": [
@@ -175,27 +175,27 @@
  "failReason": null,
  "updates": [
   {
+   "text": "Now targeting Jan 04 at 00:11 UTC",
+   "source": "https://www.spacex.com/launches/ussf494"
+  },
+  {
+   "text": "Delayed to NET January 1st UTC due to launch site weather.",
+   "source": "https://x.com/SLDelta30/status/2138025139635929511"
+  },
+  {
    "text": "Now targeting Dec 30 at 01:28 UTC",
-   "source": "https://www.spacex.com/launches/ussf494"
-  },
-  {
-   "text": "Now targeting Dec 30 at 01:20 UTC",
-   "source": "https://www.spacex.com/launches/ussf494"
-  },
-  {
-   "text": "GO for launch.",
    "source": "https://www.spacex.com/launches/ussf494"
   }
  ],
  "facts": [
-  "SpaceX launch number 142 of 2026.",
-  "The world's 310th orbital launch attempt of the year.",
-  "The 319th launch from Space Launch Complex 4E.",
+  "SpaceX launch number 2 of 2027.",
+  "The world's 2nd orbital launch attempt of the year.",
+  "The 320th launch from Space Launch Complex 4E.",
   "Booster B1097 flew for the 16th time."
  ],
  "links": [
   "https://www.spacex.com/launches/ussf494"
  ],
- "generated": "2026-12-29T20:01:42Z",
+ "generated": "2026-12-30T06:38:09Z",
  "source": "Launch Library 2 (thespacedevs.com)"
 }
