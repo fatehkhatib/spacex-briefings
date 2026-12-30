@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T06:38:16Z",
+ "generated": "2026-12-30T23:41:02Z",
  "launches": [
   {
    "slug": "starlink-group-15-21",
@@ -133,43 +133,43 @@
    "updated": "2026-12-23T14:00:30Z"
   },
   {
-   "slug": "starlink-group-15-19",
-   "name": "Starlink Group 15-19",
+   "slug": "amazon-leo",
+   "name": "Amazon Leo (LF-05)",
    "vehicle": "Falcon 9",
-   "net": "2027-01-02T17:38:00Z",
-   "status": "Go for Launch",
-   "json": "starlink-group-15-19.json",
-   "pdf": "starlink-group-15-19.pdf",
-   "pdfMedium": "starlink-group-15-19-medium.pdf",
-   "pdfLarge": "starlink-group-15-19-large.pdf",
-   "pdfXLarge": "starlink-group-15-19-xlarge.pdf",
-   "updated": "2026-12-30T06:38:09Z"
+   "net": "2027-01-07T23:49:00Z",
+   "status": "To Be Confirmed",
+   "json": "amazon-leo.json",
+   "pdf": "amazon-leo.pdf",
+   "pdfMedium": "amazon-leo-medium.pdf",
+   "pdfLarge": "amazon-leo-large.pdf",
+   "pdfXLarge": "amazon-leo-xlarge.pdf",
+   "updated": "2026-12-30T23:40:46Z"
   },
   {
    "slug": "ussf-494",
    "name": "USSF-494",
    "vehicle": "Falcon 9",
-   "net": "2027-01-04T00:11:00Z",
+   "net": "2027-01-08T23:02:00Z",
    "status": "Go for Launch",
    "json": "ussf-494.json",
    "pdf": "ussf-494.pdf",
    "pdfMedium": "ussf-494-medium.pdf",
    "pdfLarge": "ussf-494-large.pdf",
    "pdfXLarge": "ussf-494-xlarge.pdf",
-   "updated": "2026-12-30T06:38:09Z"
+   "updated": "2026-12-30T23:40:46Z"
   },
   {
-   "slug": "nrol-159",
-   "name": "NROL-159",
+   "slug": "ussf-xxx",
+   "name": "USSF-xxx (\"R-10\")",
    "vehicle": "Falcon 9",
-   "net": "2027-01-12T18:20:00Z",
-   "status": "Go for Launch",
-   "json": "nrol-159.json",
-   "pdf": "nrol-159.pdf",
-   "pdfMedium": "nrol-159-medium.pdf",
-   "pdfLarge": "nrol-159-large.pdf",
-   "pdfXLarge": "nrol-159-xlarge.pdf",
-   "updated": "2026-12-30T06:38:09Z"
+   "net": "2027-01-10T02:45:00Z",
+   "status": "To Be Confirmed",
+   "json": "ussf-xxx.json",
+   "pdf": "ussf-xxx.pdf",
+   "pdfMedium": "ussf-xxx-medium.pdf",
+   "pdfLarge": "ussf-xxx-large.pdf",
+   "pdfXLarge": "ussf-xxx-xlarge.pdf",
+   "updated": "2026-12-30T23:40:46Z"
   }
  ]
 }
