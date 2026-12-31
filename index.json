@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-31T06:32:47Z",
+ "generated": "2026-12-31T19:55:41Z",
  "launches": [
   {
    "slug": "starlink-group-15-21",
@@ -39,7 +39,7 @@
    "pdfMedium": "amazon-leo-medium.pdf",
    "pdfLarge": "amazon-leo-large.pdf",
    "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-31T06:31:41Z"
+   "updated": "2026-12-31T19:54:41Z"
   },
   {
    "slug": "ussf-491",
@@ -136,14 +136,14 @@
    "slug": "amazon-leo",
    "name": "Amazon Leo (LF-05)",
    "vehicle": "Falcon 9",
-   "net": "2027-01-07T23:49:00Z",
-   "status": "To Be Confirmed",
+   "net": "2027-01-07T23:59:00Z",
+   "status": "Go for Launch",
    "json": "amazon-leo.json",
    "pdf": "amazon-leo.pdf",
    "pdfMedium": "amazon-leo-medium.pdf",
    "pdfLarge": "amazon-leo-large.pdf",
    "pdfXLarge": "amazon-leo-xlarge.pdf",
-   "updated": "2026-12-31T06:32:35Z"
+   "updated": "2026-12-31T19:55:29Z"
   },
   {
    "slug": "ussf-494",
